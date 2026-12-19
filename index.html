@@ -3,20 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta property="og:image" content="https://ankitkumar-qa.github.io/og-image.png">
+<meta name="twitter:image" content="https://ankitkumar-qa.github.io/og-image.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="color-scheme" content="dark">
-<meta name="theme-color" content="#0a0a0f">
+<meta name="theme-color" content="#0c0d22">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%90%9B%3C/text%3E%3C/svg%3E">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Ankit Kumar | QA Tester">
 <meta property="og:description" content="Manual QA tester with 3 years of experience on live mobile games. Bug reports, test cases and test plans.">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
 <title>Ankit Kumar | QA Tester</title>
 <meta name="description" content="Ankit Kumar is a manual QA tester with 3 years of experience testing live software products and games. Available for work.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0a0a0f;--card:#111118;--line:rgba(255,255,255,.09);--ink:#f2f2f5;--muted:#9a9aa8;--green:#3ddc84;--purple:#b58cff;--yellow:#f0c24b;--blue:#5fa8ff;color-scheme:dark;
+:root{--bg:#0c0d22;--card:#14153a;--line:rgba(255,255,255,.09);--ink:#f2f2f5;--muted:#9a9aa8;--green:#3ddc84;--purple:#b58cff;--yellow:#f0c24b;--blue:#5fa8ff;color-scheme:dark;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
 *,*::before,*::after{box-sizing:border-box}
@@ -39,12 +42,12 @@ svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stro
 .status::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--green)}
 h1{font:400 clamp(3rem,9vw,4.6rem)/1 "Instrument Serif",Georgia,serif;margin:14px 0 10px;letter-spacing:-.01em}
 .role{color:var(--muted);font-size:1.2rem}.role b{color:var(--ink);font-weight:600}
-.about{color:var(--muted);max-width:60ch;margin:16px 0 22px}
+.about{color:var(--muted);max-width:none;margin:16px 0 22px}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:10px;text-decoration:none;font-weight:500;background:#2a2a33;color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:10px;text-decoration:none;font-weight:500;background:#26295a;color:var(--ink)}
 .btn.w{background:#f0f0f3;color:#0a0a0f}
 .btn{transition:transform .15s,background .15s}
-.btn:hover{background:#3a3a45;transform:translateY(-2px)}
+.btn:hover{background:#363a78;transform:translateY(-2px)}
 .btn.w:hover{background:#fff}
 .social{display:flex;gap:18px;margin-top:22px;color:var(--muted)}
 .social a:hover{color:var(--ink)}
@@ -71,7 +74,10 @@ details .body>p{color:var(--muted);font-size:.94rem;margin-bottom:12px}
 @keyframes open{from{opacity:0;transform:translateY(-6px)}}
 summary>svg{transition:transform .2s}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
-.chips span{font-size:.76rem;padding:2px 10px;border-radius:6px;border:1px solid var(--line);background:#16161d;color:var(--muted)}
+.chips span{font-size:.76rem;padding:2px 10px;border-radius:6px;border:1px solid var(--line);background:#181a3f;color:var(--muted)}
+.chips span{cursor:default;transition:transform .14s ease-out,background .14s,color .14s,border-color .14s}
+@media (hover:hover){.chips span:hover{transform:translateY(-3px) scale(1.08);background:#2c2f66;color:var(--ink);border-color:rgba(255,255,255,.28)}}
+@media (prefers-reduced-motion:reduce){.chips span:hover{transform:none}}
 .chips span.gm{color:var(--purple);border-color:rgba(181,140,255,.3);background:rgba(181,140,255,.08)}
 .rimg{display:block;width:100%;height:auto;border-radius:10px}
 .rkw{color:var(--muted);font-size:.88rem}
@@ -79,7 +85,7 @@ summary>svg{transition:transform .2s}
 .rview:hover{color:#fff}
 .rdl{justify-content:center;width:100%}
 .bento{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.card{background:linear-gradient(160deg,#16161f,var(--card));border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:12px;min-width:0}
+.card{background:linear-gradient(160deg,#1b1c45,var(--card));border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:12px;min-width:0}
 .card.w{grid-column:span 2}.card.f{grid-column:1/-1;align-items:center;text-align:center;padding:38px 20px;text-decoration:none;color:var(--muted);font-size:.8rem;letter-spacing:.14em}
 .card p{color:var(--muted);font-size:.94rem}
 .tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
@@ -125,9 +131,9 @@ th{color:var(--muted);font-weight:500}
 .steps span{color:var(--muted);font-size:.9rem}
 @media (max-width:700px){.skrow{grid-template-columns:1fr}}
 footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;margin-top:90px;color:var(--muted);font-size:.88rem}
-.dock{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom,0px));display:flex;gap:6px;padding:8px;border-radius:20px;background:rgba(20,20,28,.82);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid var(--line);z-index:20}
-.dock a{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#1d1d26;color:var(--muted);text-decoration:none;transform-origin:50% 100%;transition:transform .14s ease-out,background .14s,color .14s;will-change:transform}
-.dock a:hover,.dock a:focus-visible{background:#2d2d38;color:var(--ink)}
+.dock{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom,0px));display:flex;gap:6px;padding:8px;border-radius:20px;background:rgba(16,17,44,.82);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid var(--line);z-index:20}
+.dock a{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#1c1e47;color:var(--muted);text-decoration:none;transform-origin:50% 100%;transition:transform .12s ease-out,background .14s,color .14s;will-change:transform}
+.dock a:hover,.dock a:focus-visible{background:#2c2f66;color:var(--ink)}
 @media (max-width:760px){.bento{grid-template-columns:1fr}.card.w{grid-column:auto}.banner{height:190px}.avatar{width:88px;height:88px;right:18px;bottom:-36px}}
 
 .bt{position:absolute;inset:0 0 28px;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 16px;color:#1c1c20}
@@ -135,9 +141,9 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;margin-
 .bt span{margin-top:8px;color:#2c2c32;font-size:clamp(.82rem,3.4vw,1.25rem);line-height:1.3}
 .sc:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 .social a{display:grid;place-items:center;min-width:44px;min-height:44px;margin:-8px}
-.social{gap:10px;margin-left:-4px}#top{scroll-margin-top:40px}
+.social{gap:10px;margin-left:-4px}#top{scroll-margin-top:40px}section[id]{scroll-margin-top:20px}
 main{padding-left:max(22px,env(safe-area-inset-left));padding-right:max(22px,env(safe-area-inset-right))}
-.dock{max-width:calc(100vw - 16px);overflow:hidden}
+.dock{max-width:calc(100vw - 16px);overflow:visible;gap:8px;padding:8px 12px}
 @media (max-width:560px){
 #work dl{grid-template-columns:1fr !important;gap:2px 0}
 #work dt{font-size:.78rem;letter-spacing:.04em;margin-top:10px}
@@ -153,7 +159,31 @@ main{padding-left:max(14px,env(safe-area-inset-left));padding-right:max(14px,env
 }
 @media (max-height:480px) and (orientation:landscape){.dock{display:none}body{padding-bottom:30px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media print{.dock,.marq{display:none}body{background:#fff;color:#000}}
+.run{margin-top:26px;max-width:440px;font-size:.86rem;border:1px solid var(--line);border-radius:14px;background:linear-gradient(160deg,#1b1c45,var(--card));padding:16px 20px;font:500 .86rem/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.run .rh{display:flex;justify-content:space-between;gap:10px;color:var(--muted);padding-bottom:8px;border-bottom:1px solid var(--line)}
+.run ul{list-style:none;margin:0;padding:0}
+.run li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px dashed rgba(255,255,255,.14)}
+.run .ok{color:#4ade9a;white-space:nowrap}.run .no{color:#ff6f91;white-space:nowrap}.run p{margin-top:12px}
+.run p{margin:8px 0 0;color:var(--muted);font-size:.74rem}
+.card.feat{border-color:rgba(129,140,248,.5);background:linear-gradient(150deg,#2a2d70,#171947 70%)}
+.card.feat h3{font-size:1.7rem;letter-spacing:-.01em}
+.checks{margin:0;padding-left:18px;color:var(--muted);font-size:.94rem}.checks li{margin:3px 0}
+.btn.cp{font:inherit;font-weight:500;border:0;cursor:pointer}
+.mailrow{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:center;color:var(--muted);font-size:.94rem}
+.hrow{display:block}
+.hrow .run{max-width:none}
+@media (min-width:860px){.hrow{display:grid;grid-template-columns:minmax(0,1fr) minmax(320px,400px);gap:40px;align-items:start}.hrow .run{margin-top:-96px;position:relative;z-index:2}}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.how .card{gap:6px}.how h3{font-size:1.08rem}.how p{font-size:.92rem}
+.stp{font:600 .78rem/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#8f97ff;margin-bottom:4px}
+@media (max-width:760px){.how{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:480px){.how{grid-template-columns:1fr}}
+.skgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.skcard{gap:10px}.skcard:last-child{grid-column:1/-1}
+@media (max-width:700px){.skgrid{grid-template-columns:1fr}}
+.skcard .sd{font-size:.86rem;margin-top:-6px}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(700px 480px at 88% 6%,rgba(99,102,241,.30),transparent 70%),radial-gradient(760px 560px at -5% 42%,rgba(79,70,229,.20),transparent 70%),radial-gradient(520px 380px at 70% 95%,rgba(61,220,132,.07),transparent 70%)}
+@media print{body::before{display:none}.dock,.marq{display:none}body{background:#fff;color:#000}}
 </style>
 </head>
 <body>
@@ -191,16 +221,34 @@ main{padding-left:max(14px,env(safe-area-inset-left));padding-right:max(14px,env
 <p class="status">AVAILABLE FOR WORK</p>
 <h1>Ankit Kumar</h1>
 <p class="role">You can call me a <span class="sr">QA Tester</span><b id="word" aria-hidden="true">QA Tester</b><span class="caret" aria-hidden="true"></span></p>
+<div class="hrow">
+<div class="hl">
+<!-- LOCATION: when decided, remove these comment marks and edit the text
+<p class="about" style="margin-bottom:8px;color:var(--ink)"><svg class="i" style="width:16px;height:16px;vertical-align:-3px;margin-right:6px"><use href="#cal"/></svg>City, State, India - open to relocation</p>
+-->
 <p class="about">I have 3 years of manual testing experience on live software products, mostly mobile games. I find the bugs users would hit first, check purchases and ads, read the network traffic behind a bug, and write reports developers can act on.</p>
 <div class="btns">
 <a class="btn" href="resumes/Ankit_Kumar_Resume.pdf" target="_blank" rel="noopener"><svg class="i"><use href="#doc"/></svg>Resume / CV</a>
-<a class="btn w" href="mailto:ankitsharmaeway@gmail.com"><svg class="i"><use href="#mail"/></svg>Get in touch</a>
+<a class="btn w" href="https://mail.google.com/mail/?extsrc=mailto&amp;url=mailto%3Aankitsharmaeway%40gmail.com" target="_blank" rel="noopener" data-mail="ankitsharmaeway@gmail.com"><svg class="i"><use href="#mail"/></svg>Get in touch</a>
 </div>
 <div class="social">
 <a href="https://www.linkedin.com/in/mr-ankit-kumar7/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="i"><use href="#in"/></svg></a>
 <a href="https://github.com/ankitkumar-qa" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i"><use href="#gh"/></svg></a>
 <a href="https://x.com/ankit_sharma7" target="_blank" rel="noopener" aria-label="X (Twitter)"><svg class="i"><use href="#x"/></svg></a>
-<a href="mailto:ankitsharmaeway@gmail.com" aria-label="Email"><svg class="i"><use href="#mail"/></svg></a>
+<a href="https://mail.google.com/mail/?extsrc=mailto&amp;url=mailto%3Aankitsharmaeway%40gmail.com" target="_blank" rel="noopener" data-mail="ankitsharmaeway@gmail.com" aria-label="Email"><svg class="i"><use href="#mail"/></svg></a>
+</div>
+</div>
+<div class="run" role="group" aria-label="Test run coverage">
+<div class="rh"><span>test_run: ankit</span><span>coverage</span></div>
+<ul>
+<li><span>Functional + Regression</span><b class="ok">&#10003; PASS</b></li>
+<li><span>Android + iOS devices</span><b class="ok">&#10003; PASS</b></li>
+<li><span>Item purchase and inventory</span><b class="ok">&#10003; PASS</b></li>
+<li><span>Localization + UI</span><b class="ok">&#10003; PASS</b></li>
+<li><span>Bugs slipping through</span><b class="no">&#10005; BLOCKED</b></li>
+</ul>
+<p>Logged in JIRA with repro steps and network log analysis.</p>
+</div>
 </div>
 </header>
 
@@ -241,26 +289,47 @@ main{padding-left:max(14px,env(safe-area-inset-left));padding-right:max(14px,env
 
 <section id="process">
 <h2>How I test</h2>
-<ol class="steps">
-<li><b>Understand</b><span>Read the feature and ask questions about unclear rules.</span></li>
-<li><b>Plan</b><span>Write test cases and choose devices and builds.</span></li>
-<li><b>Test</b><span>Run the cases, then explore beyond them.</span></li>
-<li><b>Report</b><span>Log bugs with steps, evidence and severity.</span></li>
-<li><b>Retest</b><span>Verify fixes and check that nothing else broke.</span></li>
-</ol>
+<div class="how">
+<article class="card"><span class="stp">Step 1</span><h3>Understand</h3><p>Read the feature and ask questions about unclear rules.</p></article>
+<article class="card"><span class="stp">Step 2</span><h3>Plan</h3><p>Choose scope, devices and builds.</p></article>
+<article class="card"><span class="stp">Step 3</span><h3>Write test cases</h3><p>Cover normal, negative and edge cases.</p></article>
+<article class="card"><span class="stp">Step 4</span><h3>Execute</h3><p>Run smoke, functional and exploratory tests.</p></article>
+<article class="card"><span class="stp">Step 5</span><h3>Report bugs</h3><p>Log steps, environment, evidence and severity in JIRA.</p></article>
+<article class="card"><span class="stp">Step 6</span><h3>Retest</h3><p>Verify fixes and run regression before release.</p></article>
+</div>
+</section>
+
+<section id="checklists">
+<h2>Testing checklists</h2>
+<div class="bento">
+<article class="card"><h3>Game testing</h3><ul class="checks"><li>Gameplay, controls and rewards</li><li>Calls, notifications and app switching</li><li>Network loss and reconnect</li><li>Live events and daily resets</li><li>Purchases and ads</li></ul></article>
+<article class="card"><h3>Mobile apps</h3><ul class="checks"><li>Install, update and reinstall</li><li>Permissions: allow and deny</li><li>Offline mode and low storage</li><li>Android and iOS differences</li><li>Screen sizes and orientation</li></ul></article>
+<article class="card"><h3>Web apps</h3><ul class="checks"><li>Forms, login and sessions</li><li>Chrome, Firefox, Safari and Edge</li><li>Phone, tablet and desktop layouts</li><li>Loading and error messages</li><li>Slow and dropped connections</li></ul></article>
+</div>
 </section>
 
 <section id="work">
 <h2>Proof of work</h2>
 <div class="bento">
-<article class="card">
-<ul class="tags"><li class="g">Game testing</li><li class="p">Live events</li></ul>
-<h3>Games I have tested</h3>
-<p><b style="color:var(--ink)">Monopoly GO.</b> Board game with live events and rewards.</p>
-<p><b style="color:var(--ink)">Stumble Guys.</b> Multiplayer party game with frequent updates.</p>
-<p><b style="color:var(--ink)">Marvel Strike Force.</b> Squad RPG with deep progression.</p>
+<article class="card feat" style="grid-column:1/-1">
+<ul class="tags"><li class="g">Game testing</li><li class="p">Live events</li><li class="y">In-app purchases</li></ul>
+<h3>Monopoly GO</h3>
+<p style="color:#c9cbe8">Board game with live events and rewards. I tested new builds, live events and regression rounds, and checked purchases and ads on Android and iOS.</p>
+<p style="color:#c9cbe8">I caught lost and duplicate purchases, and used Charles Proxy to find the cause behind the symptom.</p>
 </article>
 <article class="card w">
+<ul class="tags"><li class="g">Game testing</li><li class="p">Live events</li></ul>
+<h3>Other games tested</h3>
+<p><b style="color:var(--ink)">Stumble Guys.</b> Multiplayer party game with frequent updates.</p>
+<p><b style="color:var(--ink)">Marvel Strike Force.</b> Squad RPG with deep progression.</p>
+<p>On each game: new builds, live events and regression rounds.</p>
+</article>
+<article class="card">
+<ul class="tags"><li class="y">In-app purchases</li><li class="b">Ads</li></ul>
+<h3>Purchases and ads</h3>
+<p>Receipt validation on Google Play and the App Store, sandbox testing, currency conversion, and ads-oriented testing.</p>
+</article>
+<article class="card" style="grid-column:1/-1">
 <ul class="tags"><li class="b">JIRA</li><li class="y">Charles Proxy</li><li class="g">Example</li></ul>
 <h3>Bug report: purchased item missing after restart</h3>
 <dl style="grid-template-columns:140px 1fr">
@@ -278,7 +347,7 @@ main{padding-left:max(14px,env(safe-area-inset-left));padding-right:max(14px,env
 <dt>Evidence</dt><dd>bug_item_missing_after_restart.mp4 and a network log. The purchase succeeds, but the next sync does not include the item.</dd>
 </dl>
 </article>
-<article class="card w">
+<article class="card" style="grid-column:1/-1">
 <ul class="tags"><li class="p">Test design</li><li class="g">Manual testing</li><li class="g">Example</li></ul>
 <h3>Test cases: item purchase</h3>
 <dl style="grid-template-columns:140px 1fr">
@@ -297,11 +366,6 @@ main{padding-left:max(14px,env(safe-area-inset-left));padding-right:max(14px,env
 <tr><td>TC-05</td><td>Item is not granted when the payment is cancelled</td><td>Medium</td><td>3m</td></tr>
 <tr><td>TC-06</td><td>Purchase syncs after the device comes back online</td><td>Medium</td><td>10m</td></tr>
 </table></div>
-</article>
-<article class="card">
-<ul class="tags"><li class="y">In-app purchases</li><li class="b">Ads</li></ul>
-<h3>Purchases and ads</h3>
-<p>Receipt validation on Google Play and the App Store, sandbox testing, currency conversion, and ads-oriented testing.</p>
 </article>
 <article class="card" style="grid-column:1/-1">
 <ul class="tags"><li class="p">Test planning</li><li class="g">Example</li></ul>
@@ -407,7 +471,8 @@ main{padding-left:max(14px,env(safe-area-inset-left));padding-right:max(14px,env
 <div class="card" style="align-items:center;text-align:center;padding:38px 20px">
 <h2 style="margin:0">Open to QA roles</h2>
 <p>Available to join immediately. On-site roles and relocation are fine.</p>
-<div class="btns" style="justify-content:center"><a class="btn w" href="mailto:ankitsharmaeway@gmail.com">Get in touch</a><a class="btn" href="resumes/Ankit_Kumar_Resume.pdf" target="_blank" rel="noopener"><svg class="i"><use href="#doc"/></svg>Resume / CV</a></div>
+<div class="mailrow"><span>ankitsharmaeway@gmail.com</span><button class="btn cp" type="button" data-copy="ankitsharmaeway@gmail.com"><svg class="i"><use href="#mail"/></svg><span>Copy email</span></button></div>
+<div class="btns" style="justify-content:center"><a class="btn w" href="https://mail.google.com/mail/?extsrc=mailto&amp;url=mailto%3Aankitsharmaeway%40gmail.com" target="_blank" rel="noopener" data-mail="ankitsharmaeway@gmail.com">Get in touch</a><a class="btn" href="resumes/Ankit_Kumar_Resume.pdf" target="_blank" rel="noopener"><svg class="i"><use href="#doc"/></svg>Resume / CV</a></div>
 </div>
 </section>
 
@@ -421,7 +486,7 @@ main{padding-left:max(14px,env(safe-area-inset-left));padding-right:max(14px,env
 <a href="#work" aria-label="Proof of work"><svg class="i"><use href="#bug"/></svg></a>
 <a href="https://github.com/ankitkumar-qa" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i"><use href="#gh"/></svg></a>
 <a href="https://www.linkedin.com/in/mr-ankit-kumar7/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="i"><use href="#in"/></svg></a>
-<a href="mailto:ankitsharmaeway@gmail.com" aria-label="Email"><svg class="i"><use href="#mail"/></svg></a>
+<a href="https://mail.google.com/mail/?extsrc=mailto&amp;url=mailto%3Aankitsharmaeway%40gmail.com" target="_blank" rel="noopener" data-mail="ankitsharmaeway@gmail.com" aria-label="Email"><svg class="i"><use href="#mail"/></svg></a>
 </nav>
 <script>
 (function(){
@@ -440,16 +505,31 @@ if(c>=word.length){del=true;setTimeout(tick,1900);return}
 setTimeout(tick,85)}};
 setTimeout(tick,1900);
 }
+var ua=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)||(navigator.maxTouchPoints>1&&/Mac/.test(navigator.platform));
+document.querySelectorAll('a[data-mail]').forEach(function(a){a.addEventListener('click',function(e){
+if(ua){e.preventDefault();window.location.href='mailto:'+a.getAttribute('data-mail');}});});
+document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',function(){
+var t=b.getAttribute('data-copy'),l=b.querySelector('span'),old=l.textContent;
+var done=function(ok){l.textContent=ok?'Copied':'Press Ctrl+C to copy';setTimeout(function(){l.textContent=old},1800)};
+if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(function(){done(true)},function(){done(false)})}
+else{var x=document.createElement('textarea');x.value=t;x.style.position='fixed';x.style.opacity='0';document.body.appendChild(x);x.select();var ok=false;try{ok=document.execCommand('copy')}catch(e){}document.body.removeChild(x);done(ok)}});});
 var dock=document.querySelector('.dock');
 var icons=[].slice.call(dock.querySelectorAll('a'));
 if(!reduce){
 dock.addEventListener('pointermove',function(e){
 if(e.pointerType==='touch')return;
+var sc=[],ex=[],tot=0;
 icons.forEach(function(a){
-var r=a.getBoundingClientRect(),d=Math.abs(e.clientX-(r.left+r.width/2));
-var s=1+0.9*Math.exp(-(d*d)/(2*38*38));
-a.style.transform='translateY('+(-(s-1)*16)+'px) scale('+s+')';});});
-dock.addEventListener('pointerleave',function(){icons.forEach(function(a){a.style.transform=''})});
+var r=a.getBoundingClientRect(),w=a.offsetWidth,cx=r.left+r.width/2-(parseFloat(a.dataset.sx)||0);
+var d=Math.abs(e.clientX-cx);
+var s=1+0.8*Math.exp(-(d*d)/(2*42*42));
+sc.push(s);ex.push(w*(s-1));tot+=w*(s-1);});
+var run=0;
+icons.forEach(function(a,i){
+var shift=run+ex[i]/2-tot/2;run+=ex[i];
+a.dataset.sx=shift;
+a.style.transform='translateX('+shift+'px) translateY('+(-(sc[i]-1)*14)+'px) scale('+sc[i]+')';});});
+dock.addEventListener('pointerleave',function(){icons.forEach(function(a){a.style.transform='';a.dataset.sx=0})});
 }
 document.querySelectorAll('.card').forEach(function(c){
 c.addEventListener('pointermove',function(e){
