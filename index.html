@@ -19,11 +19,11 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#0c0d22;--card:#14153a;--line:rgba(255,255,255,.09);--ink:#f2f2f5;--muted:#9a9aa8;--green:#3ddc84;--purple:#b58cff;--yellow:#f0c24b;--blue:#5fa8ff;color-scheme:dark;
+:root{--bg:#0b0d1d;--card:#14153a;--line:rgba(255,255,255,.09);--ink:#f2f2f5;--muted:#9a9aa8;--green:#3ddc84;--purple:#b58cff;--yellow:#f0c24b;--blue:#5fa8ff;color-scheme:dark;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
 *,*::before,*::after{box-sizing:border-box}
-body{margin:0;background:var(--bg) radial-gradient(rgba(255,255,255,.045) 1px,transparent 1px) 0 0/22px 22px;color:var(--ink);font:400 16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;padding-bottom:110px}
+body{margin:0;background:radial-gradient(ellipse 1000px 490px at 100% 0,rgba(88,96,240,.34),transparent) no-repeat,radial-gradient(ellipse 700px 430px at 0 50%,rgba(88,96,240,.33),transparent) no-repeat,radial-gradient(rgba(129,140,248,.26) .5px,transparent 1.3px) 0 0/24px 24px,var(--bg);color:var(--ink);font:400 16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;padding-bottom:110px}
 main{max-width:920px;margin:0 auto;padding:40px 22px 0}
 h1,h2,h3,p{margin:0}
 h2{font-size:1.3rem;font-weight:500;margin-bottom:22px}
@@ -37,7 +37,6 @@ svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stro
 .banner svg.art{position:absolute;inset:0;width:100%;height:100%}
 .banner::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,rgba(10,10,15,.55))}
 .avatar{position:absolute;right:28px;bottom:-42px;width:104px;height:104px;border-radius:50%;padding:4px;background:linear-gradient(135deg,#3ddc84,#5fa8ff);box-shadow:0 0 0 6px var(--bg);z-index:2}
-.avatar span{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;background:#0f1a24;font:400 2.4rem "Instrument Serif",Georgia,serif;color:var(--ink)}
 .status{display:flex;align-items:center;gap:8px;margin-top:30px;font-size:.78rem;letter-spacing:.06em;color:var(--green);font-weight:500}
 .status::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--green)}
 h1{font:400 clamp(3rem,9vw,4.6rem)/1 "Instrument Serif",Georgia,serif;margin:14px 0 10px;letter-spacing:-.01em}
@@ -78,12 +77,6 @@ summary>svg{transition:transform .2s}
 .chips span{cursor:default;transition:transform .14s ease-out,background .14s,color .14s,border-color .14s}
 @media (hover:hover){.chips span:hover{transform:translateY(-3px) scale(1.08);background:#2c2f66;color:var(--ink);border-color:rgba(255,255,255,.28)}}
 @media (prefers-reduced-motion:reduce){.chips span:hover{transform:none}}
-.chips span.gm{color:var(--purple);border-color:rgba(181,140,255,.3);background:rgba(181,140,255,.08)}
-.rimg{display:block;width:100%;height:auto;border-radius:10px}
-.rkw{color:var(--muted);font-size:.88rem}
-.rview{display:flex;justify-content:center;align-items:center;gap:8px;font-weight:600;font-size:1.05rem;text-decoration:none;padding:4px 0}
-.rview:hover{color:#fff}
-.rdl{justify-content:center;width:100%}
 .bento{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .card{background:linear-gradient(160deg,#1b1c45,var(--card));border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:12px;min-width:0}
 .card.w{grid-column:span 2}.card.f{grid-column:1/-1;align-items:center;text-align:center;padding:38px 20px;text-decoration:none;color:var(--muted);font-size:.8rem;letter-spacing:.14em}
@@ -124,11 +117,6 @@ th{color:var(--muted);font-weight:500}
 .skrow{display:grid;grid-template-columns:170px 1fr;gap:10px 20px;padding:16px 0;border-top:1px solid var(--line)}
 .skrow:last-child{border-bottom:1px solid var(--line)}
 .skrow .meta{padding-top:4px}
-.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;counter-reset:s;list-style:none;padding:0;margin:0}
-.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
-.steps li::before{content:counter(s);display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#22222c;color:var(--ink);font-size:.8rem;margin-bottom:10px}
-.steps b{display:block;font-weight:600;margin-bottom:4px}
-.steps span{color:var(--muted);font-size:.9rem}
 @media (max-width:700px){.skrow{grid-template-columns:1fr}}
 footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;margin-top:90px;color:var(--muted);font-size:.88rem}
 .dock{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom,0px));display:flex;gap:6px;padding:8px;border-radius:20px;background:rgba(16,17,44,.82);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid var(--line);z-index:20}
@@ -159,11 +147,11 @@ main{padding-left:max(14px,env(safe-area-inset-left));padding-right:max(14px,env
 }
 @media (max-height:480px) and (orientation:landscape){.dock{display:none}body{padding-bottom:30px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-.run{margin-top:26px;max-width:440px;font-size:.86rem;border:1px solid var(--line);border-radius:14px;background:linear-gradient(160deg,#1b1c45,var(--card));padding:16px 20px;font:500 .86rem/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.run{margin-top:26px;max-width:440px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(160deg,#1b1c45,var(--card));padding:16px 20px;font:500 .86rem/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
 .run .rh{display:flex;justify-content:space-between;gap:10px;color:var(--muted);padding-bottom:8px;border-bottom:1px solid var(--line)}
 .run ul{list-style:none;margin:0;padding:0}
 .run li{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px dashed rgba(255,255,255,.14)}
-.run .ok{color:#4ade9a;white-space:nowrap}.run .no{color:#ff6f91;white-space:nowrap}.run p{margin-top:12px}
+.run .ok{color:#4ade9a;white-space:nowrap}.run .no{color:#ff6f91;white-space:nowrap}
 .run p{margin:8px 0 0;color:var(--muted);font-size:.74rem}
 .card.feat{border-color:rgba(129,140,248,.5);background:linear-gradient(150deg,#2a2d70,#171947 70%)}
 .card.feat h3{font-size:1.7rem;letter-spacing:-.01em}
@@ -178,12 +166,16 @@ main{padding-left:max(14px,env(safe-area-inset-left));padding-right:max(14px,env
 .stp{font:600 .78rem/1 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:#8f97ff;margin-bottom:4px}
 @media (max-width:760px){.how{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:480px){.how{grid-template-columns:1fr}}
-.skgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
-.skcard{gap:10px}.skcard:last-child{grid-column:1/-1}
-@media (max-width:700px){.skgrid{grid-template-columns:1fr}}
-.skcard .sd{font-size:.86rem;margin-top:-6px}
-body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:radial-gradient(700px 480px at 88% 6%,rgba(99,102,241,.30),transparent 70%),radial-gradient(760px 560px at -5% 42%,rgba(79,70,229,.20),transparent 70%),radial-gradient(520px 380px at 70% 95%,rgba(61,220,132,.07),transparent 70%)}
-@media print{body::before{display:none}.dock,.marq{display:none}body{background:#fff;color:#000}}
+@media print{
+:root{--bg:#fff;--card:#fff;--ink:#000;--muted:#333;--line:#bbb;--green:#0a6b36;--purple:#5b2bb0;--yellow:#7a5200;--blue:#1a4fa0}
+body{background:#fff!important;color:#000;padding-bottom:0}
+.card::before,.dock,.marq,.caret{display:none}
+.card,.run,details{background:#fff!important;border-color:#999;break-inside:avoid}
+.btn,.btn.w{background:#fff!important;color:#000!important;border:1px solid #777}
+.chips span,.tags li{background:#fff!important;color:#000;border-color:#777}
+.card p,.about,.checks,.run .rh,.run p{color:#222}
+.run .ok{color:#0a6b36}.run .no{color:#b0002f}
+}
 </style>
 </head>
 <body>
@@ -196,7 +188,6 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;ba
 <symbol id="gh" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></symbol>
 <symbol id="x" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></symbol>
 <symbol id="doc" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></symbol>
-<symbol id="dl" viewBox="0 0 24 24"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16"/></symbol>
 <symbol id="chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
 <symbol id="cal" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></symbol>
 </defs></svg>
@@ -222,10 +213,7 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;ba
 <h1>Ankit Kumar</h1>
 <p class="role">You can call me a <span class="sr">QA Tester</span><b id="word" aria-hidden="true">QA Tester</b><span class="caret" aria-hidden="true"></span></p>
 <div class="hrow">
-<div class="hl">
-<!-- LOCATION: when decided, remove these comment marks and edit the text
-<p class="about" style="margin-bottom:8px;color:var(--ink)"><svg class="i" style="width:16px;height:16px;vertical-align:-3px;margin-right:6px"><use href="#cal"/></svg>City, State, India - open to relocation</p>
--->
+<div>
 <p class="about">I have 3 years of manual testing experience on live software products, mostly mobile games. I find the bugs users would hit first, check purchases and ads, read the network traffic behind a bug, and write reports developers can act on.</p>
 <div class="btns">
 <a class="btn" href="resumes/Ankit_Kumar_Resume.pdf" target="_blank" rel="noopener"><svg class="i"><use href="#doc"/></svg>Resume / CV</a>
@@ -253,15 +241,15 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;ba
 </header>
 
 <div class="marq" role="group" aria-label="Skills and tools"><div class="track">
-<ul><li>MANUAL TESTING</li><li>FUNCTIONAL TESTING</li><li>REGRESSION TESTING</li><li>GAME TESTING</li><li>JIRA</li><li>CHARLES PROXY</li><li>IN-APP PURCHASE TESTING</li><li>ADS TESTING</li><li>BUG REPORTING</li><li>SQL</li><li>AUTOMATION (LEARNING)</li></ul>
-<ul aria-hidden="true"><li>MANUAL TESTING</li><li>FUNCTIONAL TESTING</li><li>REGRESSION TESTING</li><li>GAME TESTING</li><li>JIRA</li><li>CHARLES PROXY</li><li>IN-APP PURCHASE TESTING</li><li>ADS TESTING</li><li>BUG REPORTING</li><li>SQL</li><li>AUTOMATION (LEARNING)</li></ul>
+<ul><li>MANUAL TESTING</li><li>FUNCTIONAL TESTING</li><li>REGRESSION TESTING</li><li>GAME TESTING</li><li>JIRA</li><li>CHARLES PROXY</li><li>IN-APP PURCHASE TESTING</li><li>ADS TESTING</li><li>BUG REPORTING</li><li>SQL (LEARNING)</li><li>AUTOMATION (LEARNING)</li></ul>
+<ul aria-hidden="true"><li>MANUAL TESTING</li><li>FUNCTIONAL TESTING</li><li>REGRESSION TESTING</li><li>GAME TESTING</li><li>JIRA</li><li>CHARLES PROXY</li><li>IN-APP PURCHASE TESTING</li><li>ADS TESTING</li><li>BUG REPORTING</li><li>SQL (LEARNING)</li><li>AUTOMATION (LEARNING)</li></ul>
 </div></div>
 
 <section id="experience">
 <h2>Work Experience</h2>
 <div class="tl">
 <div class="dot"><svg class="i"><use href="#job"/></svg></div>
-<details name="exp" open>
+<details open>
 <summary><div><h3 style="display:inline">Senior Test Engineer</h3><span class="co">GlobalStep Services Pvt Ltd</span><div class="when"><svg class="i"><use href="#cal"/></svg>November 2023 to October 2026</div></div><svg class="i"><use href="#chev"/></svg></summary>
 <div class="body">
 <p>Manual testing of live products, mostly mobile games, focused on purchases, ads and clear bug evidence.</p>
@@ -358,14 +346,15 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;ba
 <dt>Steps</dt><dd><ol><li>Open the store.</li><li>Tap the Buy button on an item.</li><li>Complete the payment.</li><li>Check A.</li><li>Open the inventory.</li><li>Check B.</li></ol></dd>
 <dt>Expected results</dt><dd><ul><li>A: The purchase success message and reward animation play without graphical issues.</li><li>B: The item appears in the inventory once, and the currency balance is correct.</li></ul></dd>
 </dl>
-<div class="sc" tabindex="0" role="region" aria-label="Table, scrolls sideways on small screens"><table>
-<tr><th>ID</th><th>More cases in this set</th><th>Priority</th><th>Estimate</th></tr>
+<div class="sc" tabindex="0" role="region" aria-label="Test cases for item purchase, scrolls sideways on small screens"><table>
+<thead><tr><th scope="col">ID</th><th scope="col">More cases in this set</th><th scope="col">Priority</th><th scope="col">Estimate</th></tr></thead>
+<tbody>
 <tr><td>TC-02</td><td>Purchased item stays after app restart</td><td>High</td><td>3m</td></tr>
 <tr><td>TC-03</td><td>Purchased item is restored after reinstall</td><td>High</td><td>8m</td></tr>
 <tr><td>TC-04</td><td>Purchase is not duplicated when the network drops during payment</td><td>High</td><td>10m</td></tr>
 <tr><td>TC-05</td><td>Item is not granted when the payment is cancelled</td><td>Medium</td><td>3m</td></tr>
 <tr><td>TC-06</td><td>Purchase syncs after the device comes back online</td><td>Medium</td><td>10m</td></tr>
-</table></div>
+</tbody></table></div>
 </article>
 <article class="card" style="grid-column:1/-1">
 <ul class="tags"><li class="p">Test planning</li><li class="g">Example</li></ul>
@@ -425,21 +414,23 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;ba
 <dt>Steps</dt><dd><ol><li>Move the device time past the daily reset.</li><li>Open the game and go to the daily tasks screen.</li><li>Check A.</li><li>Check B.</li></ol></dd>
 <dt>Expected results</dt><dd><ul><li>A: The progress bar fills by the unclaimed amount without tapping Claim.</li><li>B: The rewards are granted once and the balance is correct.</li></ul></dd>
 </dl>
-<div class="sc" tabindex="0" role="region" aria-label="Table, scrolls sideways on small screens"><table>
-<tr><th>ID</th><th>More cases in this set</th><th>Priority</th><th>Estimate</th></tr>
+<div class="sc" tabindex="0" role="region" aria-label="Test cases for daily reward autoclaim, scrolls sideways on small screens"><table>
+<thead><tr><th scope="col">ID</th><th scope="col">More cases in this set</th><th scope="col">Priority</th><th scope="col">Estimate</th></tr></thead>
+<tbody>
 <tr><td>TC-02</td><td>Rewards from several missed days are shown on one reward screen</td><td>High</td><td>8m</td></tr>
 <tr><td>TC-03</td><td>Unclaimed rewards are lost after the weekly reset</td><td>High</td><td>5m</td></tr>
 <tr><td>TC-04</td><td>Autoclaim does not run when the feature flag is off</td><td>High</td><td>5m</td></tr>
 <tr><td>TC-05</td><td>Reward is not duplicated when the app is relaunched during the reward screen</td><td>High</td><td>5m</td></tr>
 <tr><td>TC-06</td><td>Unclaimed rewards are claimed the next day after a client upgrade</td><td>Medium</td><td>10m</td></tr>
 <tr><td>TC-07</td><td>Returning player after several weeks sees the correct welcome flow</td><td>Medium</td><td>10m</td></tr>
-</table></div>
+</tbody></table></div>
 </article>
 <article class="card" style="grid-column:1/-1">
 <ul class="tags"><li class="p">Test planning</li><li class="b">Compatibility</li><li class="g">Example</li></ul>
 <h3>Compatibility checklist for a new build</h3>
-<div class="sc" tabindex="0" role="region" aria-label="Table, scrolls sideways on small screens"><table>
-<tr><th>Area</th><th>What I check</th><th>Priority</th></tr>
+<div class="sc" tabindex="0" role="region" aria-label="Compatibility checklist, scrolls sideways on small screens"><table>
+<thead><tr><th scope="col">Area</th><th scope="col">What I check</th><th scope="col">Priority</th></tr></thead>
+<tbody>
 <tr><td>Screen sizes</td><td>Smallest phone and a tablet: no overlapping or cut-off screens</td><td>High</td></tr>
 <tr><td>Notch and corners</td><td>Dynamic Island and punch-hole cameras: text and buttons are not covered</td><td>High</td></tr>
 <tr><td>OS versions</td><td>Oldest and newest supported: launch, play and purchases work</td><td>High</td></tr>
@@ -449,9 +440,9 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;ba
 <tr><td>Orientation</td><td>Rotate mid-flow: the state is kept and nothing stretches</td><td>Medium</td></tr>
 <tr><td>Performance</td><td>Frame rate and load times on a low-end device</td><td>Medium</td></tr>
 <tr><td>Languages</td><td>Longest-text language: strings fit and are not cut off</td><td>Medium</td></tr>
-</table></div>
+</tbody></table></div>
 </article>
-<a class="card f" href="https://www.linkedin.com/in/mr-ankit-kumar7/" target="_blank" rel="noopener"><span class="ic" aria-hidden="true"><svg class="i"><use href="#in"/></svg></span><span class="ic s" aria-hidden="true"><svg class="i"><use href="#in"/></svg></span>MORE ABOUT ME ON LINKEDIN<span class="arr" aria-hidden="true">↗</span></a>
+<a class="card f" href="https://www.linkedin.com/in/mr-ankit-kumar7/" target="_blank" rel="noopener"><span class="ic" aria-hidden="true"><svg class="i"><use href="#in"/></svg></span><span class="ic s" aria-hidden="true"><svg class="i"><use href="#in"/></svg></span><span>MORE ABOUT ME ON LINKEDIN<span class="arr" aria-hidden="true">↗</span></span></a>
 </div>
 <p class="note">The bug report, test cases and test plan are made-up examples of how I work. They are not real defects. The games named are public, live titles. I do not share internal tickets, builds or player data.</p>
 </section>
@@ -462,7 +453,7 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;ba
 <div class="card row"><span class="meta">SEPTEMBER 2022 TO JUNE 2024</span><h3>Master of Computer Applications</h3><p>Quantum University, Uttarakhand</p></div>
 <div class="card row"><span class="meta">AUGUST 2019 TO JUNE 2022</span><h3>Bachelor of Computer Applications</h3><p>L. N. Mishra Institute of Economic Development &amp; Social Change, Patna</p></div>
 <div class="card row"><span class="meta">COMPLETED OCTOBER 2026</span><h3>ISTQB Foundation Level course</h3><p>Crash course by Rahul Shetty Academy.</p></div>
-<div class="card row"><span class="meta">IN PROGRESS</span><h3>SQL</h3><p>Learning SQL now, with API testing next.</p></div>
+<div class="card row"><span class="meta">IN PROGRESS</span><h3>SQL and API testing</h3><p>Learning SQL and API testing with Postman.</p></div>
 <div class="card row"><span class="meta">IN PROGRESS</span><h3>Test automation</h3><p>Learning the basics of test automation.</p></div>
 </div>
 </section>
