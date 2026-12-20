@@ -1,25 +1,49 @@
-# Ankit Kumar | QA Tester Portfolio
+<div align="center">
 
-**Senior Test Engineer | Manual Testing | Software & Game QA | LiveOps QA**
+# Ankit Kumar
 
-A professional portfolio showcasing 3 years of manual testing experience on live software products, primarily mobile games. My focus is on functional quality, release readiness, defect investigation, monetization testing and actionable bug reporting.
+### Senior Test Engineer · Game QA · LiveOps QA
 
-**[View Live Portfolio](https://ankitkumar-qa.github.io/)** · **[View Resume / CV](resumes/Ankit_Kumar_Resume.pdf)** · **[LinkedIn](https://www.linkedin.com/in/mr-ankit-kumar7/)**
+*I break things politely, document them clearly, and help ship builds players actually enjoy.*
 
-**[Download Portfolio Source (ZIP)](https://github.com/ankitkumar-qa/ankitkumar-qa.github.io/archive/refs/heads/main.zip)**
+[![Live Portfolio](https://img.shields.io/badge/Live-Portfolio-3ddc84?style=for-the-badge&logo=githubpages&logoColor=black)](https://ankitkumar-qa.github.io/)
+[![Resume](https://img.shields.io/badge/Resume-PDF-b58cff?style=for-the-badge&logo=adobeacrobatreader&logoColor=black)](resumes/Ankit_Kumar_Resume.pdf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-5fa8ff?style=for-the-badge&logo=linkedin&logoColor=black)](https://www.linkedin.com/in/mr-ankit-kumar7/)
+[![Download ZIP](https://img.shields.io/badge/Download-Source%20ZIP-f0c24b?style=for-the-badge&logo=github&logoColor=black)](https://github.com/ankitkumar-qa/ankitkumar-qa.github.io/archive/refs/heads/main.zip)
 
-## Professional Experience
+![HTML5](https://img.shields.io/badge/HTML5-0b0d1d?style=flat-square&logo=html5&logoColor=e34f26)
+![CSS3](https://img.shields.io/badge/CSS3-0b0d1d?style=flat-square&logo=css3&logoColor=1572b6)
+![JavaScript](https://img.shields.io/badge/Vanilla%20JS-0b0d1d?style=flat-square&logo=javascript&logoColor=f7df1e)
+![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-0b0d1d?style=flat-square&logo=github&logoColor=white)
+![Zero Dependencies](https://img.shields.io/badge/Dependencies-0-3ddc84?style=flat-square)
 
-**GlobalStep Services Pvt. Ltd. — Senior Test Engineer**  
-Company tenure: November 2023 – October 2026
+</div>
 
-- Tested new builds, live events and regression cycles across Android and iOS.
-- Validated in-app purchases, inventory, receipt validation, sandbox payments, currency conversion and ads.
-- Investigated network requests using Charles Proxy to provide actionable defect evidence.
-- Reported and tracked defects in JIRA with preconditions, reproduction steps, severity and video evidence.
-- Verified fixes, validated builds, reported results to clients and mentored teammates.
+---
 
-## Games Tested
+## ✦ Who I Am
+
+I'm a QA engineer with **3 years** of hands-on manual testing on live mobile games and software products. My work sits where quality meets release pressure: functional testing, defect investigation, monetization flows and bug reports developers can act on without a follow-up question.
+
+| | |
+| --- | --- |
+| **Role** | Senior Test Engineer |
+| **Focus** | Game QA, LiveOps, Manual Testing |
+| **Experience** | 3 years |
+| **Company tenure** | GlobalStep Services Pvt. Ltd., November 2023 – October 2026 |
+| **Availability** | Immediate joiner, open to on-site roles and relocation |
+
+---
+
+## ✦ What I Bring
+
+- **Release confidence:** new builds, live events and regression cycles across Android and iOS.
+- **Monetization QA:** in-app purchases, inventory, receipt validation, sandbox payments, currency conversion and ads.
+- **Evidence-first debugging:** network inspection with Charles Proxy, so every defect arrives with proof.
+- **Clean defect tracking:** JIRA tickets with preconditions, repro steps, severity and video evidence.
+- **Team impact:** fix verification, build validation, client reporting and mentoring teammates.
+
+### Games Tested
 
 | Game | Genre |
 | --- | --- |
@@ -27,69 +51,80 @@ Company tenure: November 2023 – October 2026
 | Stumble Guys | Multiplayer party game |
 | Marvel Strike Force | Squad-based RPG |
 
-## Skills & Tools
+---
+
+## ✦ Toolbox
 
 | Area | Coverage |
 | --- | --- |
-| Testing types | Manual, functional, integration, end-to-end, regression, smoke, sanity, exploratory, playtesting, compatibility, localization and performance |
-| Platforms and domains | Android, iOS, game testing, mobile apps and web apps |
-| Game QA | Live events, multiplayer synchronization, progression, rewards, in-app purchases, ads and A/B testing |
-| Test design | Requirement analysis, test cases, test plans, bug reports, severity and priority, defect lifecycle, boundary value analysis, edge cases and bug isolation |
-| Tools | JIRA, TestRail, Charles Proxy, Kibana, Bugsnag, Playgami, Confluence, GitHub, 3uTools, Game Bench, ChatGPT and Claude |
-| Processes | Agile, SDLC, STLC, sprint planning, build validation, client reporting, mentoring and remote collaboration |
+| **Testing types** | Manual, functional, integration, end-to-end, regression, smoke, sanity, exploratory, playtesting, compatibility, localization, performance |
+| **Platforms** | Android, iOS, mobile games, mobile apps, web apps |
+| **Game QA** | Live events, multiplayer sync, progression, rewards, IAP, ads, A/B testing |
+| **Test design** | Requirement analysis, test cases, test plans, bug reports, severity and priority, defect lifecycle, boundary value analysis, edge cases, bug isolation |
+| **Tools** | JIRA, TestRail, Charles Proxy, Kibana, Bugsnag, Playgami, Confluence, GitHub, 3uTools, Game Bench, ChatGPT, Claude |
+| **Process** | Agile, SDLC, STLC, sprint planning, build validation, client reporting, remote collaboration |
 
-## How I Test
+---
 
-1. **Understand:** Review requirements and clarify feature rules.
-2. **Plan:** Define scope, devices, environments and builds.
-3. **Design:** Write positive, negative and edge-case test cases.
-4. **Execute:** Perform smoke, functional and exploratory testing.
-5. **Report:** Document defects with reproducible steps, environment, severity and evidence.
-6. **Retest:** Verify fixes and perform regression testing before release.
+## ✦ How I Test
 
-## QA Proof of Work
+```text
+Understand  →  Plan  →  Design  →  Execute  →  Report  →  Retest
+```
 
-The portfolio includes the following illustrative QA artifacts:
+1. **Understand:** review requirements and clarify feature rules.
+2. **Plan:** define scope, devices, environments and builds.
+3. **Design:** write positive, negative and edge-case test cases.
+4. **Execute:** smoke, functional and exploratory testing.
+5. **Report:** reproducible steps, environment, severity and evidence.
+6. **Retest:** verify fixes and run regression before release.
 
-| Artifact | Scenario / Coverage |
+---
+
+## ✦ QA Proof of Work
+
+Illustrative artifacts that show how I think and document:
+
+| Artifact | Scenario |
 | --- | --- |
-| Bug report | Purchased item missing after app restart |
-| Bug report | Co-op partner progress desynchronization |
-| Bug report | Player-reported leaderboard issue that cannot be reproduced |
-| Test cases | Item purchase, persistence, restoration, cancellation and network interruptions |
-| Test cases | Daily reward autoclaim, feature flags, resets, duplicate rewards and upgrades |
-| Test plan | In-app purchase flow, scope, environments, risks and exit criteria |
-| Compatibility checklist | Screen sizes, OS versions, interruptions, network changes, orientation, performance and localization |
+| 🐞 Bug report | Purchased item missing after app restart |
+| 🐞 Bug report | Co-op partner progress desynchronization |
+| 🐞 Bug report | Player-reported leaderboard issue that cannot be reproduced |
+| ✅ Test cases | Purchase, persistence, restoration, cancellation, network interruptions |
+| ✅ Test cases | Daily reward autoclaim, feature flags, resets, duplicate rewards, upgrades |
+| 📋 Test plan | In-app purchase flow: scope, environments, risks, exit criteria |
+| 📱 Checklist | Screen sizes, OS versions, interruptions, network changes, orientation, localization |
 
-[Explore QA proof of work](https://ankitkumar-qa.github.io/#work)
+**[Explore the work →](https://ankitkumar-qa.github.io/#work)**
 
-## Testing Checklists
+---
 
-- **Game testing:** Gameplay, controls, rewards, interruptions, reconnects, live events, daily resets, purchases and ads.
-- **Mobile application testing:** Installation, updates, reinstallation, permissions, offline behavior, low storage, platform differences and screen orientation.
-- **Web application testing:** Forms, authentication, sessions, cross-browser compatibility, responsive layouts, loading states, errors and network conditions.
+## ✦ Learning Path
 
-## Education & Continuous Learning
+- **MCA:** Quantum University, Uttarakhand (September 2022 – June 2024)
+- **BCA:** L. N. Mishra Institute of Economic Development & Social Change, Patna (August 2019 – June 2022)
+- **ISTQB Foundation Level preparation course:** Rahul Shetty Academy (completed October 2026; a course completion, not an ISTQB certification)
+- **Now learning:** SQL, REST API testing with Postman, test automation fundamentals
 
-- **MCA — Quantum University, Uttarakhand** (September 2022 – June 2024)
-- **BCA — L. N. Mishra Institute of Economic Development & Social Change, Patna** (August 2019 – June 2022)
-- **ISTQB Foundation Level preparation course — Rahul Shetty Academy** (completed October 2026; course completion, not a claim of ISTQB certification)
-- **Currently learning:** SQL, REST API testing with Postman and test automation fundamentals.
+---
 
-## Portfolio Features
+## ✦ Under the Hood
 
-- Responsive single-page design for desktop, tablet and mobile.
-- Expandable work experience and structured QA skill categories.
-- Illustrative test-run status display and interactive QA work samples.
-- Animated introduction, navigation dock and hidden achievement interaction.
-- PDF resume access, social links and email-copy functionality.
-- Reduced-motion support, keyboard focus styling and print-friendly CSS.
+This site is hand-built with **no frameworks, no build step and no npm**. One `index.html` file does everything.
 
-## Technologies & Hosting
+| Layer | What's used |
+| --- | --- |
+| **Markup** | HTML5, semantic sections (`home`, `experience`, `skills`, `process`, `checklists`, `work`, `background`, `contact`) |
+| **Styling** | CSS3 with custom properties, dark glassmorphism look (`backdrop-filter`), accent palette of green, purple, yellow and blue |
+| **Typography** | Google Fonts: **Instrument Serif** for headlines, **Inter** for body text |
+| **Interactivity** | Vanilla JavaScript: expandable experience, interactive QA samples, test-run status display, email copy via the Clipboard API |
+| **Graphics** | Inline SVG icons, embedded base64 profile photo |
+| **Polish** | Animated intro, navigation dock, hidden achievement, reduced-motion support, keyboard focus styles, print-friendly CSS |
+| **Responsive** | Desktop, tablet and mobile layouts from a single page |
+| **SEO and sharing** | Canonical URL, Open Graph metadata, social preview image |
+| **Hosting** | GitHub Pages, free and auto-deployed on every push to `main` |
 
-HTML5, CSS3, vanilla JavaScript, inline SVG, Google Fonts and GitHub Pages. No JavaScript framework, package installation or build process is required.
-
-## Repository Structure
+### Repository Structure
 
 ```text
 ankitkumar-qa.github.io/
@@ -99,71 +134,75 @@ ankitkumar-qa.github.io/
 └── README.md
 ```
 
-The website is served through GitHub Pages. To preview locally, open `index.html` in a browser with the resume folder in the same directory. Internet access is needed for external fonts and links.
+---
 
-## Download and Reuse This Portfolio
+## ✦ Download and Make It Yours
 
-You can use this portfolio as a starting point for your own QA or professional website. No paid hosting, framework, npm installation or advanced coding knowledge is required.
+Want a portfolio like this? Grab the source and remix it. No paid hosting, no framework, no install.
 
-- [Download the complete source code (ZIP)](https://github.com/ankitkumar-qa/ankitkumar-qa.github.io/archive/refs/heads/main.zip)
-- [View the GitHub repository](https://github.com/ankitkumar-qa/ankitkumar-qa.github.io)
-- Alternatively, click **Code → Download ZIP** on the repository page.
+**[⬇ Download the source ZIP](https://github.com/ankitkumar-qa/ankitkumar-qa.github.io/archive/refs/heads/main.zip)** · **[View the repo](https://github.com/ankitkumar-qa/ankitkumar-qa.github.io)** · or use **Code → Download ZIP** on the repo page.
 
-### 1. Customize your portfolio
+### 1 · Customize
 
-1. Extract the ZIP file and open `index.html` in VS Code or Notepad.
-2. Use `Ctrl + F` to find and replace Ankit Kumar, the page title, description, job details, education, skills and contact links.
-3. Replace the QA work samples with your own original examples. Do not claim someone else's experience.
-4. To replace the profile photo, find `data:image/jpeg;base64` in the avatar image and replace its entire `src` value with `profile.jpg`. Place your own image next to `index.html`.
-5. Put your resume PDF in the `resumes/` folder. Replace all three references to `resumes/Ankit_Kumar_Resume.pdf` with your own file path.
-6. Update the canonical URL, Open Graph URL, social preview image URLs and other metadata to match your own website. Supply your own `og-image.png` and `apple-touch-icon.png`, or remove their references if not needed.
-7. Customize the colors in the CSS `:root` variables and the banner text if desired.
-8. Open `index.html` in a browser and check the layout, navigation, resume links and contact links.
+1. Extract the ZIP and open `index.html` in VS Code or Notepad.
+2. Press `Ctrl + F` and replace the name, title, description, job details, education, skills and contact links.
+3. Swap the QA samples for your **own original** examples. Never claim someone else's work.
+4. For your photo, find `data:image/jpeg;base64` in the avatar `<img>`, replace the whole `src` with `profile.jpg`, and put your image beside `index.html`.
+5. Drop your resume PDF in `resumes/` and update all three references to `resumes/Ankit_Kumar_Resume.pdf`.
+6. Update the canonical URL, Open Graph URL and preview image URLs. Add your own `og-image.png` and `apple-touch-icon.png`, or remove those references.
+7. Tweak the colors in the CSS `:root` variables.
+8. Open `index.html` in your browser and test the layout, navigation and every link.
 
-### 2. Publish your portfolio for free using GitHub Pages
+### 2 · Go Live on GitHub Pages (free)
 
-1. Create or sign in to your free [GitHub account](https://github.com/).
+1. Sign in to [GitHub](https://github.com/).
 2. Click **+ → New repository**.
-3. Name the repository `YOUR-USERNAME.github.io`, replacing `YOUR-USERNAME` with your actual GitHub username.
-4. Select **Public** and click **Create repository**.
-5. Upload `index.html`, your `resumes/` folder and any images you use. Keep `index.html` at the repository root, not inside an extra folder. You may also upload a personalized `README.md`.
-6. Commit the files to the `main` branch.
-7. Open **Settings → Pages** in your repository.
-8. Under **Build and deployment**, select **Deploy from a branch**.
-9. Select **main** and **/ (root)**, then click **Save**.
-10. Wait for deployment to complete. Check the **Actions** or **Pages** tab for status.
-11. Open `https://YOUR-USERNAME.github.io/` and test your published website.
+3. Name it exactly `YOUR-USERNAME.github.io`.
+4. Choose **Public** and click **Create repository**.
+5. Upload `index.html`, the `resumes/` folder and any images. Keep `index.html` at the repo root.
+6. Commit to the `main` branch.
+7. Go to **Settings → Pages**.
+8. Under **Build and deployment**, choose **Deploy from a branch**.
+9. Select **main** and **/ (root)**, then **Save**.
+10. Wait for the deployment (watch the **Actions** or **Pages** tab).
+11. Visit `https://YOUR-USERNAME.github.io/`. You're live. 🚀
 
-Official guide: [Creating a GitHub Pages site](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site).
+Official guide: [Creating a GitHub Pages site](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site)
 
-### 3. Troubleshooting
+### 3 · Troubleshooting
 
-| Issue | What to check |
+| Issue | Check |
 | --- | --- |
-| Website shows 404 | Repository name, Pages settings, deployment status and root-level `index.html` |
-| Resume does not open | Exact filename, capitalization and folder path |
-| Profile image is missing | Image filename and `src` path |
-| Old version still appears | Wait for deployment and refresh with `Ctrl + F5` |
-| Social preview is missing | Open Graph image URL and uploaded image file |
+| 404 page | Repo name, Pages settings, deployment status, root-level `index.html` |
+| Resume won't open | Exact filename, capitalization, folder path |
+| Photo missing | Image filename and `src` path |
+| Old version showing | Wait for deploy, then hard refresh with `Ctrl + F5` |
+| No social preview | Open Graph image URL and uploaded image file |
 
-Remember that files in a public repository can be viewed and downloaded by anyone. Never upload confidential work materials, credentials or private player data.
+> Public repos can be viewed and downloaded by anyone. Never upload confidential work material, credentials or private player data.
 
-## Availability & Contact
+---
 
-Available to join immediately; open to on-site roles and relocation. Interested in Software QA, Game QA and Manual Testing opportunities.
+## ✦ Let's Talk
 
-- **Portfolio:** https://ankitkumar-qa.github.io/
-- **LinkedIn:** https://www.linkedin.com/in/mr-ankit-kumar7/
-- **GitHub:** https://github.com/ankitkumar-qa
-- **X:** https://x.com/ankit_sharma7
-- **Email:** [ankitsharmaeway@gmail.com](mailto:ankitsharmaeway@gmail.com)
+Software QA, Game QA, Manual Testing. If you're shipping something players will touch, I'd like to help make it solid.
 
-## Disclaimer
+| | |
+| --- | --- |
+| 🌐 **Portfolio** | [ankitkumar-qa.github.io](https://ankitkumar-qa.github.io/) |
+| 💼 **LinkedIn** | [mr-ankit-kumar7](https://www.linkedin.com/in/mr-ankit-kumar7/) |
+| 🐙 **GitHub** | [ankitkumar-qa](https://github.com/ankitkumar-qa) |
+| 𝕏 **X** | [@ankit_sharma7](https://x.com/ankit_sharma7) |
+| ✉️ **Email** | [ankitsharmaeway@gmail.com](mailto:ankitsharmaeway@gmail.com) |
 
-The sample bug reports, test cases, test plans, checklists and test-run display are illustrative demonstrations of QA methodology, not actual defect records or live test results. No confidential internal tickets, proprietary builds or player data are shared. Game names and trademarks belong to their respective owners.
+---
 
-## Template Usage & Copyright
+<sub>**Disclaimer:** the sample bug reports, test cases, test plans, checklists and test-run display are illustrative demonstrations of QA methodology, not real defect records or live results. No confidential tickets, proprietary builds or player data are shared. Game names and trademarks belong to their owners.</sub>
 
-The website code may be downloaded, adapted and published as your own personal portfolio. Please replace my name, photo, resume, contact details, professional experience and QA examples with your own information. Permission to reuse the website template does not extend to my personal content or third-party trademarks.
+<sub>**Template usage:** the website code may be downloaded, adapted and published as your own portfolio. Replace my name, photo, resume, contact details, experience and QA examples with your own. Reuse of the template does not extend to my personal content or third-party trademarks.</sub>
 
-© 2026 Ankit Kumar. Personal portfolio content remains reserved.
+<div align="center">
+
+<sub>© 2026 Ankit Kumar. Personal portfolio content remains reserved.</sub>
+
+</div>
