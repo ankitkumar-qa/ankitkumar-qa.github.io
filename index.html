@@ -3,7 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="canonical" href="https://ankitkumar-qa.github.io/">
+<meta property="og:url" content="https://ankitkumar-qa.github.io/">
 <meta property="og:image" content="https://ankitkumar-qa.github.io/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ankit Kumar, QA Tester. Break it first.">
 <meta name="twitter:image" content="https://ankitkumar-qa.github.io/og-image.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="color-scheme" content="dark">
@@ -27,7 +32,7 @@ body{margin:0;background:radial-gradient(ellipse 1000px 490px at 100% 0,rgba(88,
 main{max-width:920px;margin:0 auto;padding:40px 22px 0}
 h1,h2,h3,p{margin:0}
 h2{font-size:1.3rem;font-weight:500;margin-bottom:22px}
-h3{font-size:1.15rem;font-weight:600}
+h3,.h3{font-size:1.15rem;font-weight:600}
 a{color:inherit}
 a:focus-visible,summary:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
 svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
@@ -36,7 +41,7 @@ svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stro
 .avatar img{display:block;width:100%;height:100%;border-radius:50%;object-fit:cover}
 .banner svg.art{position:absolute;inset:0;width:100%;height:100%}
 .banner::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 45%,rgba(10,10,15,.55))}
-.avatar{position:absolute;right:28px;bottom:-42px;width:104px;height:104px;border-radius:50%;padding:4px;background:linear-gradient(135deg,#3ddc84,#5fa8ff);box-shadow:0 0 0 6px var(--bg);z-index:2}
+.avatar{position:absolute;right:28px;bottom:-42px;width:104px;height:104px;border-radius:50%;padding:2px;background:var(--bg);box-shadow:0 0 0 3px var(--bg);z-index:2}
 .status{display:flex;align-items:center;gap:8px;margin-top:30px;font-size:.78rem;letter-spacing:.06em;color:var(--green);font-weight:500}
 .status::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--green)}
 h1{font:400 clamp(3rem,9vw,4.6rem)/1 "Instrument Serif",Georgia,serif;margin:14px 0 10px;letter-spacing:-.01em}
@@ -176,6 +181,32 @@ body{background:#fff!important;color:#000;padding-bottom:0}
 .card p,.about,.checks,.run .rh,.run p{color:#222}
 .run .ok{color:#0a6b36}.run .no{color:#b0002f}
 }
+
+.ach{grid-column:1/-1;flex-direction:row;align-items:center;gap:16px;padding:22px}
+.ach-ic{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;flex:none;background:#1f1f27;border:1px solid var(--line);color:var(--muted);transition:background .4s,color .4s,border-color .4s}
+.ach-ic svg{width:24px;height:24px}
+.ach-ic .tr{display:none}
+.ach-t{flex:1;min-width:0}
+.ach-tag{font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.ach-nm{margin:2px 0 0;font-size:1.08rem;font-weight:600;color:var(--muted)}
+.ach-sc{margin:2px 0 0;font-size:.82rem;color:var(--muted)}
+.ach-bar{height:6px;border-radius:3px;background:rgba(255,255,255,.08);margin-top:10px;max-width:280px;overflow:hidden}
+.ach-bar span{display:block;height:100%;width:var(--p,0%);background:var(--muted);transition:width 1s linear,background .4s}
+.ach[data-state=unlocked] .ach-ic{background:rgba(240,194,75,.14);border-color:rgba(240,194,75,.45);color:var(--yellow)}
+.ach[data-state=unlocked] .ach-ic .tr{display:block}
+.ach[data-state=unlocked] .ach-ic .lk{display:none}
+.ach[data-state=unlocked] .ach-tag{color:var(--yellow)}
+.ach[data-state=unlocked] .ach-nm{color:var(--ink)}
+.ach[data-state=unlocked] .ach-bar span{width:100%;background:var(--yellow)}
+.ach-btn{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;text-decoration:none;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:#9bb4ff;border:1px solid rgba(129,140,248,.5);border-radius:10px;padding:10px 16px;transition:background .2s}
+.ach-btn:hover,.ach-btn:focus-visible{background:rgba(129,140,248,.16)}
+.ach-btn .arr{display:inline-block;transition:transform .2s}
+.ach-btn:hover .arr{transform:translate(3px,-3px)}
+@keyframes achpop{0%{transform:scale(.98)}50%{transform:scale(1.015)}100%{transform:scale(1)}}
+.ach.pop{animation:achpop .5s ease-out}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (max-width:760px){.ach{flex-wrap:wrap}.ach-t{flex-basis:calc(100% - 70px)}.ach-btn{width:100%;justify-content:center}}
+@media (prefers-reduced-motion:reduce){.ach.pop{animation:none}.ach-bar span,.ach-ic{transition:none}.ach-btn:hover .arr{transform:none}}
 </style>
 </head>
 <body>
@@ -250,7 +281,7 @@ body{background:#fff!important;color:#000;padding-bottom:0}
 <div class="tl">
 <div class="dot"><svg class="i"><use href="#job"/></svg></div>
 <details open>
-<summary><div><h3 style="display:inline">Senior Test Engineer</h3><span class="co">GlobalStep Services Pvt Ltd</span><div class="when"><svg class="i"><use href="#cal"/></svg>November 2023 to October 2026</div></div><svg class="i"><use href="#chev"/></svg></summary>
+<summary><span style="display:block"><span class="h3">Senior Test Engineer</span><span class="co">GlobalStep Services Pvt Ltd</span><span class="when"><svg class="i"><use href="#cal"/></svg>November 2023 to October 2026</span></span><svg class="i"><use href="#chev"/></svg></summary>
 <div class="body">
 <p>Manual testing of live products, mostly mobile games, focused on purchases, ads and clear bug evidence.</p>
 <ul>
@@ -442,7 +473,7 @@ body{background:#fff!important;color:#000;padding-bottom:0}
 <tr><td>Languages</td><td>Longest-text language: strings fit and are not cut off</td><td>Medium</td></tr>
 </tbody></table></div>
 </article>
-<a class="card f" href="https://www.linkedin.com/in/mr-ankit-kumar7/" target="_blank" rel="noopener"><span class="ic" aria-hidden="true"><svg class="i"><use href="#in"/></svg></span><span class="ic s" aria-hidden="true"><svg class="i"><use href="#in"/></svg></span><span>MORE ABOUT ME ON LINKEDIN<span class="arr" aria-hidden="true">↗</span></span></a>
+<div class="card ach" id="ach" data-state="unlocked"><span class="ach-ic" aria-hidden="true"><svg class="i lk"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><svg class="i tr"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg></span><div class="ach-t"><span class="ach-tag" id="achTag">Achievement unlocked</span><p class="ach-nm">Hidden tester found</p><p class="ach-sc">Viewed portfolio for 30+ seconds</p><div class="ach-bar" role="progressbar" aria-label="Time spent on this portfolio, out of 30 seconds" aria-valuemin="0" aria-valuemax="30" aria-valuenow="30"><span></span></div></div><a class="ach-btn" href="https://www.linkedin.com/in/mr-ankit-kumar7/" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#in"/></svg>Connect on LinkedIn<span class="arr" aria-hidden="true">↗</span></a><span class="sr" id="achLive" aria-live="polite" aria-atomic="true"></span></div>
 </div>
 <p class="note">The bug report, test cases and test plan are made-up examples of how I work. They are not real defects. The games named are public, live titles. I do not share internal tickets, builds or player data.</p>
 </section>
@@ -499,11 +530,15 @@ setTimeout(tick,1900);
 var ua=/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)||(navigator.maxTouchPoints>1&&/Mac/.test(navigator.platform));
 document.querySelectorAll('a[data-mail]').forEach(function(a){a.addEventListener('click',function(e){
 if(ua){e.preventDefault();window.location.href='mailto:'+a.getAttribute('data-mail');}});});
-document.querySelectorAll('[data-copy]').forEach(function(b){b.addEventListener('click',function(){
-var t=b.getAttribute('data-copy'),l=b.querySelector('span'),old=l.textContent;
-var done=function(ok){l.textContent=ok?'Copied':'Press Ctrl+C to copy';setTimeout(function(){l.textContent=old},1800)};
+document.querySelectorAll('[data-copy]').forEach(function(b){
+var l=b.querySelector('span'),old=l.textContent,timer;
+l.setAttribute('aria-live','polite');
+var pick=function(){var src=b.previousElementSibling,sel=window.getSelection&&window.getSelection();if(!src||!sel)return;var r=document.createRange();r.selectNodeContents(src);sel.removeAllRanges();sel.addRange(r)};
+b.addEventListener('click',function(){
+var t=b.getAttribute('data-copy');
+var done=function(ok){clearTimeout(timer);if(!ok)pick();l.textContent=ok?'Copied':'Now press Ctrl+C or \u2318C';timer=setTimeout(function(){l.textContent=old},1800)};
 if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(function(){done(true)},function(){done(false)})}
-else{var x=document.createElement('textarea');x.value=t;x.style.position='fixed';x.style.opacity='0';document.body.appendChild(x);x.select();var ok=false;try{ok=document.execCommand('copy')}catch(e){}document.body.removeChild(x);done(ok)}});});
+else{var x=document.createElement('textarea');x.value=t;x.setAttribute('readonly','');x.style.position='fixed';x.style.opacity='0';document.body.appendChild(x);x.select();x.setSelectionRange(0,t.length);var ok=false;try{ok=document.execCommand('copy')}catch(e){}document.body.removeChild(x);done(ok)}});});
 var dock=document.querySelector('.dock');
 var icons=[].slice.call(dock.querySelectorAll('a'));
 if(!reduce){
@@ -522,11 +557,26 @@ a.dataset.sx=shift;
 a.style.transform='translateX('+shift+'px) translateY('+(-(sc[i]-1)*14)+'px) scale('+sc[i]+')';});});
 dock.addEventListener('pointerleave',function(){icons.forEach(function(a){a.style.transform='';a.dataset.sx=0})});
 }
+window.addEventListener('beforeprint',function(){document.querySelectorAll('details').forEach(function(d){d.open=true})});
 document.querySelectorAll('.card').forEach(function(c){
 c.addEventListener('pointermove',function(e){
 var r=c.getBoundingClientRect();
 c.style.setProperty('--mx',(e.clientX-r.left)+'px');
 c.style.setProperty('--my',(e.clientY-r.top)+'px');});});
+})();
+</script>
+<script>
+(function(){
+var el=document.getElementById('ach');if(!el)return;
+var bar=el.querySelector('.ach-bar'),tag=document.getElementById('achTag'),live=document.getElementById('achLive');
+var GOAL=30,t=0;
+function set(n){el.style.setProperty('--p',(n/GOAL*100)+'%');bar.setAttribute('aria-valuenow',n)}
+el.setAttribute('data-state','locked');tag.textContent='Achievement locked';set(0);
+var id=setInterval(function(){
+if(document.hidden)return;
+t++;set(t);
+if(t>=GOAL){clearInterval(id);el.setAttribute('data-state','unlocked');tag.textContent='Achievement unlocked';live.textContent='Achievement unlocked: Hidden tester found';el.classList.add('pop')}
+},1000);
 })();
 </script>
 </body>
