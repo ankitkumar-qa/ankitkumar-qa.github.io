@@ -6,6 +6,8 @@ A professional portfolio showcasing 3 years of manual testing experience on live
 
 **[View Live Portfolio](https://ankitkumar-qa.github.io/)** · **[View Resume / CV](resumes/Ankit_Kumar_Resume.pdf)** · **[LinkedIn](https://www.linkedin.com/in/mr-ankit-kumar7/)**
 
+**[Download Portfolio Source (ZIP)](https://github.com/ankitkumar-qa/ankitkumar-qa.github.io/archive/refs/heads/main.zip)**
+
 ## Professional Experience
 
 **GlobalStep Services Pvt. Ltd. — Senior Test Engineer**  
@@ -99,6 +101,53 @@ ankitkumar-qa.github.io/
 
 The website is served through GitHub Pages. To preview locally, open `index.html` in a browser with the resume folder in the same directory. Internet access is needed for external fonts and links.
 
+## Download and Reuse This Portfolio
+
+You can use this portfolio as a starting point for your own QA or professional website. No paid hosting, framework, npm installation or advanced coding knowledge is required.
+
+- [Download the complete source code (ZIP)](https://github.com/ankitkumar-qa/ankitkumar-qa.github.io/archive/refs/heads/main.zip)
+- [View the GitHub repository](https://github.com/ankitkumar-qa/ankitkumar-qa.github.io)
+- Alternatively, click **Code → Download ZIP** on the repository page.
+
+### 1. Customize your portfolio
+
+1. Extract the ZIP file and open `index.html` in VS Code or Notepad.
+2. Use `Ctrl + F` to find and replace Ankit Kumar, the page title, description, job details, education, skills and contact links.
+3. Replace the QA work samples with your own original examples. Do not claim someone else's experience.
+4. To replace the profile photo, find `data:image/jpeg;base64` in the avatar image and replace its entire `src` value with `profile.jpg`. Place your own image next to `index.html`.
+5. Put your resume PDF in the `resumes/` folder. Replace all three references to `resumes/Ankit_Kumar_Resume.pdf` with your own file path.
+6. Update the canonical URL, Open Graph URL, social preview image URLs and other metadata to match your own website. Supply your own `og-image.png` and `apple-touch-icon.png`, or remove their references if not needed.
+7. Customize the colors in the CSS `:root` variables and the banner text if desired.
+8. Open `index.html` in a browser and check the layout, navigation, resume links and contact links.
+
+### 2. Publish your portfolio for free using GitHub Pages
+
+1. Create or sign in to your free [GitHub account](https://github.com/).
+2. Click **+ → New repository**.
+3. Name the repository `YOUR-USERNAME.github.io`, replacing `YOUR-USERNAME` with your actual GitHub username.
+4. Select **Public** and click **Create repository**.
+5. Upload `index.html`, your `resumes/` folder and any images you use. Keep `index.html` at the repository root, not inside an extra folder. You may also upload a personalized `README.md`.
+6. Commit the files to the `main` branch.
+7. Open **Settings → Pages** in your repository.
+8. Under **Build and deployment**, select **Deploy from a branch**.
+9. Select **main** and **/ (root)**, then click **Save**.
+10. Wait for deployment to complete. Check the **Actions** or **Pages** tab for status.
+11. Open `https://YOUR-USERNAME.github.io/` and test your published website.
+
+Official guide: [Creating a GitHub Pages site](https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-github-pages-site).
+
+### 3. Troubleshooting
+
+| Issue | What to check |
+| --- | --- |
+| Website shows 404 | Repository name, Pages settings, deployment status and root-level `index.html` |
+| Resume does not open | Exact filename, capitalization and folder path |
+| Profile image is missing | Image filename and `src` path |
+| Old version still appears | Wait for deployment and refresh with `Ctrl + F5` |
+| Social preview is missing | Open Graph image URL and uploaded image file |
+
+Remember that files in a public repository can be viewed and downloaded by anyone. Never upload confidential work materials, credentials or private player data.
+
 ## Availability & Contact
 
 Available to join immediately; open to on-site roles and relocation. Interested in Software QA, Game QA and Manual Testing opportunities.
@@ -113,6 +162,8 @@ Available to join immediately; open to on-site roles and relocation. Interested 
 
 The sample bug reports, test cases, test plans, checklists and test-run display are illustrative demonstrations of QA methodology, not actual defect records or live test results. No confidential internal tickets, proprietary builds or player data are shared. Game names and trademarks belong to their respective owners.
 
-## Copyright
+## Template Usage & Copyright
 
-© 2026 Ankit Kumar. All rights reserved.
+The website code may be downloaded, adapted and published as your own personal portfolio. Please replace my name, photo, resume, contact details, professional experience and QA examples with your own information. Permission to reuse the website template does not extend to my personal content or third-party trademarks.
+
+© 2026 Ankit Kumar. Personal portfolio content remains reserved.
