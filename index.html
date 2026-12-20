@@ -232,6 +232,59 @@ body{background:#fff!important;color:#000;padding-bottom:0}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 @media (max-width:760px){.ach{flex-wrap:wrap}.ach-t{flex-basis:calc(100% - 70px)}.ach-btn{width:100%;justify-content:center}}
 @media (prefers-reduced-motion:reduce){.ach.pop{animation:none}.ach-bar span,.ach-ic{transition:none}.ach-btn:hover .arr{transform:none}}
+
+/* test-run card: dark like banner at rest, bright look on hover */
+.run{isolation:isolate;background:radial-gradient(rgba(255,255,255,.14) 1px,transparent 1.5px) 0 0/22px 22px,var(--bg);border-color:rgba(255,255,255,.14);box-shadow:none}
+.run::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(160deg,#1b1c45,var(--card));opacity:0;transition:opacity .35s ease;pointer-events:none}
+.run:hover::after{opacity:0}
+.run:hover{transform:translateY(-6px) scale(1.015);border-color:rgba(140,148,255,.45);box-shadow:0 0 0 1px rgba(140,148,255,.18),0 0 38px 2px rgba(108,116,255,.38),0 18px 70px 6px rgba(108,116,255,.32)}
+.run:hover::before{opacity:0}
+.run>*{z-index:1}
+/* banner: a little larger than before, slightly wider than the content on desktop */
+.banner{height:238px}
+@media (min-width:1000px){.bwrap{margin-left:-10px;margin-right:-10px}.banner{height:244px}}
+@media (max-width:760px){.banner{height:215px}}
+@media (max-width:480px){.banner{height:190px}}
+@media print{.run{background:#fff!important}.run::after{display:none}}
+
+/* profile photo: a bit bigger, sitting a bit higher */
+.avatar{width:124px;height:124px;bottom:-40px}
+@media (max-width:760px){.avatar{width:100px;height:100px;bottom:-30px}}
+
+/* responsive banner: height follows the content, chips always visible, photo never covers text */
+.banner{height:auto!important;min-height:244px;display:flex}
+.bt{position:relative;inset:auto;width:100%;box-sizing:border-box;padding:38px 44px 42px;justify-content:center}
+.bch{display:flex!important}
+@media (max-width:899px){
+  .banner{min-height:0}
+  .bt{padding:32px 30px 104px}
+  .avatar{width:104px;height:104px;right:22px;bottom:-32px}
+}
+@media (max-width:480px){
+  .bt{padding:28px 20px 96px}
+  .bch{margin-top:14px;gap:6px}
+  .bch em{font-size:.72rem;padding:4px 10px}
+  .avatar{width:88px;height:88px;right:16px;bottom:-28px}
+}
+@media (max-width:340px){
+  .bt{padding:24px 16px 92px}
+  .avatar{width:76px;height:76px;right:12px}
+}
+@media (max-height:500px) and (orientation:landscape){
+  .bt{padding:24px 30px 36px}
+  .avatar{width:84px;height:84px;bottom:-24px}
+}
+
+/* tighter bottom space on narrow screens: photo tucks into the bottom-right corner */
+@media (max-width:899px){.bt{padding-bottom:78px}.avatar{width:96px;height:96px;bottom:-30px}}
+@media (max-width:480px){.bt{padding:26px 20px 58px}.avatar{width:80px;height:80px;right:14px;bottom:-32px}}
+@media (max-width:340px){.bt{padding-bottom:54px}.avatar{width:70px;height:70px;bottom:-30px}}
+@media (max-height:500px) and (orientation:landscape){.bt{padding:24px 30px 36px}.avatar{width:84px;height:84px;bottom:-24px}}
+/* phone fix: keep the banner art (bug + magnifier) fully visible instead of cropped off the right edge */
+@media (max-width:760px){
+  .banner svg.art{inset:4px -46px auto auto;width:auto;height:128px}
+  .banner svg.art>g{opacity:.3}
+}
 </style>
 </head>
 <body>
