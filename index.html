@@ -138,6 +138,7 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;margin-
 .bch em{display:inline-flex;align-items:center;gap:8px;font-style:normal;font-size:.78rem;color:#c9c9d4;background:var(--card);border:1px solid rgba(255,255,255,.12);padding:5px 12px;border-radius:99px}
 .bch em::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--c)}
 @media (max-width:760px){.banner{height:215px}.bt{padding:0 26px 30px}.ic-l{display:none}}
+@media (max-width:340px){.banner svg.art{display:none}}
 @media (max-width:480px){.banner{height:190px}.bt{padding:0 22px 44px}.bch{display:none}}
 @media print{.banner{background:#fff!important;border-color:#999}.banner svg.art{display:none}.bt,.bt b,.bt span,.bt small{color:#000!important}.bt b i{color:#0a6b36!important}}
 .sc:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
@@ -183,9 +184,8 @@ main{padding-left:max(14px,env(safe-area-inset-left));padding-right:max(14px,env
 @media (prefers-reduced-motion:reduce){.run:hover,.run li:hover .ok,.run li:hover .no,.run li:hover>span{transform:none}}
 .card.feat{border-color:rgba(129,140,248,.5);background:linear-gradient(150deg,#2a2d70,#171947 70%)}
 .card.feat h3{font-size:1.7rem;letter-spacing:-.01em}
-.checks{margin:0;padding-left:18px;color:var(--muted);font-size:.94rem}.checks li{margin:3px 0}
 .btn.cp{font:inherit;font-weight:500;border:0;cursor:pointer}
-.mailrow a.ml{text-decoration:underline;text-underline-offset:3px}.mailrow a.ml:hover{color:var(--ink)}
+.mailrow a.ml{text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:10px 0}.mailrow a.ml:hover{color:var(--ink)}
 .mailrow{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:center;color:var(--muted);font-size:.94rem}
 .hrow{display:block}
 .hrow .run{max-width:none}
@@ -202,7 +202,7 @@ body{background:#fff!important;color:#000;padding-bottom:0}
 .card,.run,details{background:#fff!important;border-color:#999;break-inside:avoid}
 .btn,.btn.w{background:#fff!important;color:#000!important;border:1px solid #777}
 .chips span,.tags li{background:#fff!important;color:#000;border-color:#777}
-.card p,.about,.checks,.run .rh,.run p{color:#222}
+.card p,.about,.run .rh,.run p{color:#222}
 .run .ok{color:#0a6b36}.run .no{color:#b0002f}
 .run{box-shadow:none!important}
 }
@@ -285,6 +285,17 @@ body{background:#fff!important;color:#000;padding-bottom:0}
   .banner svg.art{inset:4px -46px auto auto;width:auto;height:128px}
   .banner svg.art>g{opacity:.3}
 }
+.dock a{position:relative}
+.dock a .i{width:17px;height:17px}
+.dock a:focus-visible{outline:2px solid var(--purple);outline-offset:2px}
+.skrow .meta{color:#b4b4c0}
+</style>
+<style>
+/* device fixes: iOS and Android */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.dock a{width:44px;height:44px}
+@media (max-width:360px){.dock{gap:3px;padding:6px}}
+@media (hover:none){.btn:hover,.card:hover,.run:hover,.card.f:hover .arr,.ach-btn:hover .arr{transform:none}}
 </style>
 </head>
 <body>
@@ -363,7 +374,7 @@ body{background:#fff!important;color:#000;padding-bottom:0}
 <div class="body">
 <p>Manual testing of live products, mostly mobile games, focused on purchases, ads and clear bug evidence.</p>
 <ul>
-<li>Tested live mobile games, including Monopoly GO, Stumble Guys and Marvel Strike Force, across new builds, live events and regression rounds.</li>
+<li>Tested live mobile games, including Monopoly GO!, Stumble Guys and Marvel Strike Force, across new builds, live events and regression rounds.</li>
 <li>Caught purchase problems before players did, such as lost or duplicated items, by checking receipt validation on Google Play and the App Store, sandbox payments and currency conversion.</li>
 <li>Used Charles Proxy to read network requests behind ad and purchase bugs, so developers got the cause as well as the symptom.</li>
 <li>Logged and tracked defects in JIRA with preconditions, steps, severity and video evidence, and retested fixes before closing them.</li>
@@ -377,11 +388,11 @@ body{background:#fff!important;color:#000;padding-bottom:0}
 
 <section id="skills">
 <h2>Skills &amp; Tools</h2>
-<div class="skrow"><span class="meta">TESTING TYPES</span><div class="chips"><span>Manual</span><span>Functional</span><span>Integration</span><span>End-to-End</span><span>Regression</span><span>Smoke &amp; Sanity</span><span>Exploratory</span><span>Playtesting</span><span>Compatibility</span><span>Localization</span><span>Performance</span></div></div>
-<div class="skrow"><span class="meta">PLATFORMS AND DOMAINS</span><div class="chips"><span>Game testing</span><span>Mobile apps</span><span>Web apps</span><span>Android</span><span>iOS</span><span>Live events</span><span>Multiplayer sync</span><span>Progression &amp; rewards</span><span>In-app purchases</span><span>Ads testing</span><span>A/B testing</span></div></div>
-<div class="skrow"><span class="meta">TEST DESIGN</span><div class="chips"><span>Requirement analysis</span><span>Test cases</span><span>Test plans</span><span>Bug reports</span><span>Severity &amp; priority</span><span>Defect lifecycle</span><span>Boundary value analysis</span><span>Edge case testing</span><span>Bug isolation</span></div></div>
-<div class="skrow"><span class="meta">TOOLS</span><div class="chips"><span>JIRA</span><span>TestRail</span><span>Charles Proxy</span><span>Kibana</span><span>Bugsnag</span><span>Playgami</span><span>Confluence</span><span>GitHub</span><span>3uTools</span><span>Game Bench</span><span>ChatGPT</span><span>Claude</span><span>SQL (learning)</span><span>API testing with Postman (learning)</span></div></div>
-<div class="skrow"><span class="meta">PROCESS</span><div class="chips"><span>Agile SDLC/STLC</span><span>Sprint planning</span><span>Build validation</span><span>Client reporting</span><span>Mentoring</span><span>Remote collaboration</span></div></div>
+<div class="skrow"><div><span class="meta">TESTING TYPES</span><p style="margin:6px 0 0;font-size:13px;line-height:1.45;color:var(--muted);opacity:.6">Checking features work and stay stable</p></div><div class="chips"><span>Manual</span><span>Functional</span><span>Integration</span><span>End-to-End</span><span>Regression</span><span>Smoke &amp; Sanity</span><span>Exploratory</span><span>Playtesting</span><span>Compatibility</span><span>Localization</span><span>Performance</span></div></div>
+<div class="skrow"><div><span class="meta">PLATFORMS AND DOMAINS</span><p style="margin:6px 0 0;font-size:13px;line-height:1.45;color:var(--muted);opacity:.6">Where and what I test</p></div><div class="chips"><span>Game testing</span><span>Mobile apps</span><span>Web apps</span><span>Android</span><span>iOS</span><span>Live events</span><span>Multiplayer sync</span><span>Progression &amp; rewards</span><span>In-app purchases</span><span>Ads testing</span><span>A/B testing</span></div></div>
+<div class="skrow"><div><span class="meta">TEST DESIGN</span><p style="margin:6px 0 0;font-size:13px;line-height:1.45;color:var(--muted);opacity:.6">Turning requirements into clear test coverage</p></div><div class="chips"><span>Requirement analysis</span><span>Test cases</span><span>Test plans</span><span>Bug reports</span><span>Severity &amp; priority</span><span>Defect lifecycle</span><span>Boundary value analysis</span><span>Edge case testing</span><span>Bug isolation</span></div></div>
+<div class="skrow"><div><span class="meta">TOOLS</span><p style="margin:6px 0 0;font-size:13px;line-height:1.45;color:var(--muted);opacity:.6">Tracking, debugging and reporting my work</p></div><div class="chips"><span>JIRA</span><span>TestRail</span><span>Charles Proxy</span><span>Kibana</span><span>Bugsnag</span><span>Playgami</span><span>Confluence</span><span>GitHub</span><span>3uTools</span><span>Game Bench</span><span>ChatGPT</span><span>Claude</span><span>SQL (learning)</span><span>API testing with Postman (learning)</span></div></div>
+<div class="skrow"><div><span class="meta">PROCESS</span><p style="margin:6px 0 0;font-size:13px;line-height:1.45;color:var(--muted);opacity:.6">How I work with the team</p></div><div class="chips"><span>Agile SDLC/STLC</span><span>Sprint planning</span><span>Build validation</span><span>Client reporting</span><span>Mentoring</span><span>Remote collaboration</span></div></div>
 </section>
 
 <section id="process">
@@ -396,25 +407,15 @@ body{background:#fff!important;color:#000;padding-bottom:0}
 </div>
 </section>
 
-<section id="checklists">
-<h2>Testing checklists</h2>
-<div class="bento">
-<article class="card"><h3>Game testing</h3><ul class="checks"><li>Gameplay, controls and rewards</li><li>Calls, notifications and app switching</li><li>Network loss and reconnect</li><li>Live events and daily resets</li><li>Purchases and ads</li></ul></article>
-<article class="card"><h3>Mobile apps</h3><ul class="checks"><li>Install, update and reinstall</li><li>Permissions: allow and deny</li><li>Offline mode and low storage</li><li>Android and iOS differences</li><li>Screen sizes and orientation</li></ul></article>
-<article class="card"><h3>Web apps</h3><ul class="checks"><li>Forms, login and sessions</li><li>Chrome, Firefox, Safari and Edge</li><li>Phone, tablet and desktop layouts</li><li>Loading and error messages</li><li>Slow and dropped connections</li></ul></article>
-</div>
-</section>
-
 <section id="work">
 <h2>Proof of work</h2>
 <div class="bento">
-<article class="card feat" style="grid-column:1/-1">
+<article class="card">
 <ul class="tags"><li class="g">Game testing</li><li class="p">Live events</li><li class="y">In-app purchases</li></ul>
-<h3>Monopoly GO</h3>
-<p style="color:#c9cbe8">Board game with live events and rewards. I tested new builds, live events and regression rounds, and checked purchases and ads on Android and iOS.</p>
-<p style="color:#c9cbe8">I caught lost and duplicate purchases, and used Charles Proxy to find the cause behind the symptom.</p>
+<h3>Monopoly GO!</h3>
+<p>Board game with live events and rewards. Tested new builds, live events and regression rounds, with purchases and ads on Android and iOS. Caught lost and duplicate purchases, and used Charles Proxy to find the cause.</p>
 </article>
-<article class="card w">
+<article class="card">
 <ul class="tags"><li class="g">Game testing</li><li class="p">Live events</li></ul>
 <h3>Other games tested</h3>
 <p><b style="color:var(--ink)">Stumble Guys.</b> Multiplayer party game with frequent updates.</p>
@@ -427,43 +428,30 @@ body{background:#fff!important;color:#000;padding-bottom:0}
 <p>Receipt validation on Google Play and the App Store, sandbox testing, currency conversion, and ads-oriented testing.</p>
 </article>
 <article class="card" style="grid-column:1/-1">
-<ul class="tags"><li class="b">JIRA</li><li class="y">Charles Proxy</li><li class="g">Example</li></ul>
-<h3>Bug report: purchased item missing after restart</h3>
+<ul class="tags"><li class="b">JIRA</li><li class="y">Blocker</li><li class="g">Sample</li></ul>
+<h3>Bug report: daily reward is added twice after reopening the app</h3>
 <dl style="grid-template-columns:140px 1fr">
-<dt>Summary</dt><dd>In-App Purchases - Inventory - Purchased item is missing after app restart</dd>
-<dt>Severity</dt><dd class="sev">Critical. The player loses a paid item, and a restart does not fix it.</dd>
-<dt>Found during</dt><dd>Regression testing</dd>
-<dt>Found in build</dt><dd>Stage - 1.0.0 (1234)</dd>
-<dt>Environment</dt><dd>Store sandbox, mobile data and Wi-Fi</dd>
-<dt>Devices</dt><dd>Android 13 phone and iPhone 14 (both affected)</dd>
+<dt>Summary</dt><dd>Daily Rewards - Claim - Reward is added twice after the app is closed during claiming</dd>
+<dt>Severity</dt><dd class="sev">Critical</dd>
+<dt>Environment</dt><dd>Sample puzzle game, test build, Android</dd>
 <dt>Repro rate</dt><dd>5/5</dd>
-<dt>Preconditions</dt><dd><ol><li>Fresh install with a new test account.</li><li>Store test account is signed in.</li></ol></dd>
-<dt>Steps</dt><dd><ol><li>Open the store and buy any item.</li><li>Confirm the item shows in the inventory.</li><li>Close the app completely and reopen it.</li><li>Open the inventory.</li></ol></dd>
-<dt>Observed</dt><dd><ul><li>The item is gone from the inventory.</li><li>The store lets the player buy the same item again.</li></ul></dd>
-<dt>Expected</dt><dd><ul><li>The item stays in the inventory.</li><li>The store shows the item as owned.</li></ul></dd>
-<dt>Evidence</dt><dd>bug_item_missing_after_restart.mp4 and a network log. The purchase succeeds, but the next sync does not include the item.</dd>
+<dt>Preconditions</dt><dd>A daily reward is ready to claim.</dd>
+<dt>Steps</dt><dd><ol><li>Open the Daily Rewards screen.</li><li>Note the coin balance.</li><li>Tap Claim and close the app during the reward animation.</li><li>Reopen the app and open Daily Rewards.</li><li>Tap Claim again.</li></ol></dd>
+<dt>Actual</dt><dd>The same reward can be claimed again and coins are added twice.</dd>
+<dt>Expected</dt><dd>The reward is added only once and shows as claimed.</dd>
 </dl>
 </article>
 <article class="card" style="grid-column:1/-1">
-<ul class="tags"><li class="p">Test design</li><li class="g">Manual testing</li><li class="g">Example</li></ul>
-<h3>Test cases: item purchase</h3>
+<ul class="tags"><li class="p">Test design</li><li class="y">Edge case</li><li class="g">Sample</li></ul>
+<h3>Test case: daily reward reset</h3>
 <dl style="grid-template-columns:140px 1fr">
-<dt>Title</dt><dd>Purchased item is added to inventory after successful payment</dd>
-<dt>Priority</dt><dd>High</dd>
-<dt>Estimate</dt><dd>5m</dd>
-<dt>Preconditions</dt><dd><ul><li>Fresh install with a new test account.</li><li>Store test account is signed in on the device.</li><li>Note the current currency balance.</li></ul></dd>
-<dt>Steps</dt><dd><ol><li>Open the store.</li><li>Tap the Buy button on an item.</li><li>Complete the payment.</li><li>Check A.</li><li>Open the inventory.</li><li>Check B.</li></ol></dd>
-<dt>Expected results</dt><dd><ul><li>A: The purchase success message and reward animation play without graphical issues.</li><li>B: The item appears in the inventory once, and the currency balance is correct.</li></ul></dd>
+<dt>Title</dt><dd>Unclaimed daily reward does not carry over to the next day</dd>
+<dt>Priority</dt><dd>Medium</dd>
+<dt>Estimate</dt><dd>10m</dd>
+<dt>Preconditions</dt><dd><ul><li>A daily reward is ready to claim.</li><li>The daily reset is about to happen.</li></ul></dd>
+<dt>Steps</dt><dd><ol><li>Open the Daily Rewards screen and do not claim.</li><li>Note the coin balance.</li><li>Wait for the daily reset.</li><li>Reopen the Daily Rewards screen.</li><li>Check A.</li></ol></dd>
+<dt>Expected results</dt><dd><ul><li>A: Only the new day&#39;s reward can be claimed and the coin balance is unchanged.</li></ul></dd>
 </dl>
-<div class="sc" tabindex="0" role="region" aria-label="Test cases for item purchase, scrolls sideways on small screens"><table>
-<thead><tr><th scope="col">ID</th><th scope="col">More cases in this set</th><th scope="col">Priority</th><th scope="col">Estimate</th></tr></thead>
-<tbody>
-<tr><td>TC-02</td><td>Purchased item stays after app restart</td><td>High</td><td>3m</td></tr>
-<tr><td>TC-03</td><td>Purchased item is restored after reinstall</td><td>High</td><td>8m</td></tr>
-<tr><td>TC-04</td><td>Purchase is not duplicated when the network drops during payment</td><td>High</td><td>10m</td></tr>
-<tr><td>TC-05</td><td>Item is not granted when the payment is cancelled</td><td>Medium</td><td>3m</td></tr>
-<tr><td>TC-06</td><td>Purchase syncs after the device comes back online</td><td>Medium</td><td>10m</td></tr>
-</tbody></table></div>
 </article>
 <article class="card" style="grid-column:1/-1">
 <ul class="tags"><li class="p">Test planning</li><li class="g">Example</li></ul>
@@ -477,83 +465,9 @@ body{background:#fff!important;color:#000;padding-bottom:0}
 <dt>Exit criteria</dt><dd>All critical and major bugs fixed and retested, and all test cases passed.</dd>
 </dl>
 </article>
-<article class="card" style="grid-column:1/-1">
-<ul class="tags"><li class="b">JIRA</li><li class="p">Multiplayer</li><li class="g">Example</li></ul>
-<h3>Bug report: co-op partners desync</h3>
-<dl style="grid-template-columns:140px 1fr">
-<dt>Summary</dt><dd>Co-op Event - Shared Attraction - Progress does not sync between partners and resets in a loop</dd>
-<dt>Severity</dt><dd class="sev">Blocker. The player cannot progress, and a restart does not fix it.</dd>
-<dt>Found during</dt><dd>Integration testing</dd>
-<dt>Found in build</dt><dd>Stage - 1.0.0 (1250)</dd>
-<dt>Devices</dt><dd>Android 13 phone (Player A) and iPhone 14 (Player B)</dd>
-<dt>Repro rate</dt><dd>4/5</dd>
-<dt>Preconditions</dt><dd><ol><li>Two test accounts on board 4 or higher.</li><li>Both accounts are partners in an active co-op event.</li><li>Both accounts have built the same shared attraction.</li></ol></dd>
-<dt>Steps</dt><dd><ol><li>On Player A, open the shared attraction.</li><li>Make 5 contributions in a row.</li><li>On Player B, check the attraction progress after each contribution.</li><li>On Player A, close the app and reopen it.</li></ol></dd>
-<dt>Observed</dt><dd><ul><li>Player B's progress does not update after Player A's contributions.</li><li>Player A sees a repeated reset error while contributing.</li><li>After the relaunch, Player A's progress falls back to Player B's old value.</li></ul></dd>
-<dt>Expected</dt><dd><ul><li>Both players see the same progress after every contribution.</li><li>Progress is saved after a relaunch.</li></ul></dd>
-<dt>Evidence</dt><dd>bug_coop_desync.mp4 recorded on both devices, plus logs from both clients.</dd>
-</dl>
-</article>
-<article class="card" style="grid-column:1/-1">
-<ul class="tags"><li class="b">JIRA</li><li class="y">Live issue</li><li class="g">Example</li></ul>
-<h3>Bug report: player-reported issue, cannot reproduce</h3>
-<dl style="grid-template-columns:140px 1fr">
-<dt>Summary</dt><dd>Events - Leaderboard - Instances of players reporting a score of zero after the event ends</dd>
-<dt>Severity</dt><dd class="sev">Major. The player's session continues, but the result looks wrong.</dd>
-<dt>Found during</dt><dd>Live player reports</dd>
-<dt>Affects version</dt><dd>Live 1.0 (Live Code ticked)</dd>
-<dt>Repro rate</dt><dd>Cannot Reproduce</dd>
-<dt>Actual preconditions</dt><dd>Unknown at this time.</dd>
-<dt>Possible preconditions</dt><dd><ol><li>Player has scored in an active event.</li><li>Player is on the leaderboard screen when the event timer ends.</li></ol></dd>
-<dt>Actual steps</dt><dd>Unknown at this time.</dd>
-<dt>Possible steps</dt><dd><ol><li>Open the leaderboard a few minutes before the event ends.</li><li>Stay on the screen until the timer reaches zero.</li><li>Check the displayed score.</li></ol></dd>
-<dt>Observed (per reports)</dt><dd>The score shows 0 instead of the final score.</dd>
-<dt>Expected</dt><dd>The final score stays visible after the event ends.</dd>
-<dt>Notes</dt><dd>Tried 10 times on 2 devices, including a slow network, and could not reproduce it. The ticket stays open. Ask support for player logs and watch for new reports before closing.</dd>
-</dl>
-</article>
-<article class="card" style="grid-column:1/-1">
-<ul class="tags"><li class="p">Test design</li><li class="y">Edge cases</li><li class="g">Example</li></ul>
-<h3>Test cases: daily reward autoclaim</h3>
-<dl style="grid-template-columns:140px 1fr">
-<dt>Title</dt><dd>Unclaimed daily rewards are granted automatically after the daily reset</dd>
-<dt>Priority</dt><dd>High</dd>
-<dt>Estimate</dt><dd>5m</dd>
-<dt>Preconditions</dt><dd><ul><li>Autoclaim feature flag is on.</li><li>Test account has completed 2 daily tasks without claiming them.</li><li>A way to move the device time to the next day is available.</li></ul></dd>
-<dt>Steps</dt><dd><ol><li>Move the device time past the daily reset.</li><li>Open the game and go to the daily tasks screen.</li><li>Check A.</li><li>Check B.</li></ol></dd>
-<dt>Expected results</dt><dd><ul><li>A: The progress bar fills by the unclaimed amount without tapping Claim.</li><li>B: The rewards are granted once and the balance is correct.</li></ul></dd>
-</dl>
-<div class="sc" tabindex="0" role="region" aria-label="Test cases for daily reward autoclaim, scrolls sideways on small screens"><table>
-<thead><tr><th scope="col">ID</th><th scope="col">More cases in this set</th><th scope="col">Priority</th><th scope="col">Estimate</th></tr></thead>
-<tbody>
-<tr><td>TC-02</td><td>Rewards from several missed days are shown on one reward screen</td><td>High</td><td>8m</td></tr>
-<tr><td>TC-03</td><td>Unclaimed rewards are lost after the weekly reset</td><td>High</td><td>5m</td></tr>
-<tr><td>TC-04</td><td>Autoclaim does not run when the feature flag is off</td><td>High</td><td>5m</td></tr>
-<tr><td>TC-05</td><td>Reward is not duplicated when the app is relaunched during the reward screen</td><td>High</td><td>5m</td></tr>
-<tr><td>TC-06</td><td>Unclaimed rewards are claimed the next day after a client upgrade</td><td>Medium</td><td>10m</td></tr>
-<tr><td>TC-07</td><td>Returning player after several weeks sees the correct welcome flow</td><td>Medium</td><td>10m</td></tr>
-</tbody></table></div>
-</article>
-<article class="card" style="grid-column:1/-1">
-<ul class="tags"><li class="p">Test planning</li><li class="b">Compatibility</li><li class="g">Example</li></ul>
-<h3>Compatibility checklist for a new build</h3>
-<div class="sc" tabindex="0" role="region" aria-label="Compatibility checklist, scrolls sideways on small screens"><table>
-<thead><tr><th scope="col">Area</th><th scope="col">What I check</th><th scope="col">Priority</th></tr></thead>
-<tbody>
-<tr><td>Screen sizes</td><td>Smallest phone and a tablet: no overlapping or cut-off screens</td><td>High</td></tr>
-<tr><td>Notch and corners</td><td>Dynamic Island and punch-hole cameras: text and buttons are not covered</td><td>High</td></tr>
-<tr><td>OS versions</td><td>Oldest and newest supported: launch, play and purchases work</td><td>High</td></tr>
-<tr><td>Interruptions</td><td>Call, alarm or notification during a reward screen: no lost or duplicated reward</td><td>High</td></tr>
-<tr><td>Background and memory</td><td>Leave the app for 5 minutes, then return: no crash and the session is restored</td><td>High</td></tr>
-<tr><td>Network changes</td><td>Wi-Fi to mobile data to offline: clear message and no data loss</td><td>High</td></tr>
-<tr><td>Orientation</td><td>Rotate mid-flow: the state is kept and nothing stretches</td><td>Medium</td></tr>
-<tr><td>Performance</td><td>Frame rate and load times on a low-end device</td><td>Medium</td></tr>
-<tr><td>Languages</td><td>Longest-text language: strings fit and are not cut off</td><td>Medium</td></tr>
-</tbody></table></div>
-</article>
 <div class="card ach" id="ach" data-state="unlocked"><span class="ach-ic" aria-hidden="true"><svg class="i lk"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><svg class="i tr"><path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0V4z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/></svg></span><div class="ach-t"><span class="ach-tag" id="achTag">Achievement unlocked</span><p class="ach-nm">Hidden tester found</p><p class="ach-sc">Viewed portfolio for 30+ seconds</p><div class="ach-bar" role="progressbar" aria-label="Time spent on this portfolio, out of 30 seconds" aria-valuemin="0" aria-valuemax="30" aria-valuenow="30"><span></span></div></div><a class="ach-btn" href="https://www.linkedin.com/in/mr-ankit-kumar7/" target="_blank" rel="noopener"><svg class="i" aria-hidden="true"><use href="#in"/></svg>Connect on LinkedIn<span class="arr" aria-hidden="true">↗</span></a><span class="sr" id="achLive" aria-live="polite" aria-atomic="true"></span></div>
 </div>
-<p class="note">The bug report, test cases and test plan are made-up examples of how I work. They are not real defects. The games named are public, live titles. I do not share internal tickets, builds or player data.</p>
+<p class="note">The bug report, test case and test plan are samples written for this portfolio using made-up features. They are not from any employer or client project. The games named are public, live titles.</p>
 </section>
 
 <section id="background">
@@ -582,10 +496,8 @@ body{background:#fff!important;color:#000;padding-bottom:0}
 <nav class="dock" aria-label="Page sections">
 <a href="#top" aria-label="Top"><svg class="i"><use href="#home"/></svg></a>
 <a href="#experience" aria-label="Work experience"><svg class="i"><use href="#job"/></svg></a>
-<a href="resumes/Ankit_Kumar_Resume.pdf" target="_blank" rel="noopener" aria-label="Resume"><svg class="i"><use href="#doc"/></svg></a>
 <a href="#work" aria-label="Proof of work"><svg class="i"><use href="#bug"/></svg></a>
-<a href="https://github.com/ankitkumar-qa" target="_blank" rel="noopener" aria-label="GitHub"><svg class="i"><use href="#gh"/></svg></a>
-<a href="https://www.linkedin.com/in/mr-ankit-kumar7/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg class="i"><use href="#in"/></svg></a>
+<a href="resumes/Ankit_Kumar_Resume.pdf" target="_blank" rel="noopener" aria-label="Resume"><svg class="i"><use href="#doc"/></svg></a>
 <a href="https://mail.google.com/mail/?extsrc=mailto&amp;url=mailto%3Aankitsharmaeway%40gmail.com" target="_blank" rel="noopener" data-mail="ankitsharmaeway@gmail.com" aria-label="Email"><svg class="i"><use href="#mail"/></svg></a>
 </nav>
 <script>
