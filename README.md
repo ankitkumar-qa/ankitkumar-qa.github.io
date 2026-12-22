@@ -2,7 +2,7 @@
 
 <a href="https://ankitkumar-qa.github.io/"><img src="assets/banner.png" alt="Ankit Kumar, QA Tester. Break it first." width="100%"></a>
 
-<br><br>
+<br>
 
 <a href="https://ankitkumar-qa.github.io/"><img src="https://img.shields.io/badge/Live_Portfolio-3ddc84?style=for-the-badge&logo=googlechrome&logoColor=0b0d1d" alt="Live Portfolio"></a>
 <a href="resumes/Ankit_Kumar_Resume.pdf"><img src="https://img.shields.io/badge/Resume-b58cff?style=for-the-badge&logo=readdotcv&logoColor=0b0d1d" alt="Resume"></a>
@@ -10,6 +10,16 @@
 <a href="mailto:ankitsharmaeway@gmail.com"><img src="https://img.shields.io/badge/Email-f0c24b?style=for-the-badge&logo=gmail&logoColor=0b0d1d" alt="Email"></a>
 
 **[About](#about)** · **[Experience](#experience)** · **[Skills](#skills--tools)** · **[Process](#how-i-test)** · **[Proof of Work](#proof-of-work)** · **[Education](#education--learning)** · **[Template](#use-this-template)**
+
+<br>
+
+<table>
+<tr>
+<td align="center" width="240"><h3>3 years</h3><sub>Manual testing on live products</sub></td>
+<td align="center" width="240"><h3>3 live games</h3><sub>Board · Party · Squad RPG</sub></td>
+<td align="center" width="240"><h3>Android + iOS</h3><sub>Purchases, ads and live events</sub></td>
+</tr>
+</table>
 
 </div>
 
@@ -32,25 +42,34 @@ I'm a **manual QA tester** with **3 years of experience** on live software produ
 - Logged JIRA defects with preconditions, steps, severity and video evidence, then retested fixes.
 - Validated builds, reported results to the client and mentored teammates.
 
-| Game tested | Type |
-| :-- | :-- |
-| **Monopoly GO!** | Board game with live events and rewards |
-| **Stumble Guys** | Multiplayer party game |
-| **Marvel Strike Force** | Squad RPG with deep progression |
+<table>
+<tr>
+<td width="33%" valign="top"><b>🎲 Monopoly GO!</b><br><sub>Board game with live events and rewards</sub></td>
+<td width="33%" valign="top"><b>🏃 Stumble Guys</b><br><sub>Multiplayer party game with frequent updates</sub></td>
+<td width="33%" valign="top"><b>⚔️ Marvel Strike Force</b><br><sub>Squad RPG with deep progression</sub></td>
+</tr>
+</table>
 
 ## Skills & Tools
 
 | Area | Coverage |
 | :-- | :-- |
-| **Testing types** | Manual · Functional · Integration · End-to-End · Regression · Smoke & Sanity · Exploratory · Playtesting · Compatibility · Localization · Performance |
-| **Platforms & domains** | Android · iOS · Mobile apps · Web apps · Live events · Multiplayer sync · Progression & rewards · In-app purchases · Ads · A/B testing |
-| **Test design** | Requirement analysis · Test cases · Test plans · Bug reports · Severity & priority · Defect lifecycle · Boundary value analysis · Edge cases · Bug isolation |
-| **Tools** | JIRA · TestRail · Charles Proxy · Kibana · Bugsnag · Playgami · Confluence · GitHub · 3uTools · Game Bench · ChatGPT · Claude |
-| **Process** | Agile SDLC/STLC · Sprint planning · Build validation · Client reporting · Mentoring · Remote collaboration |
+| **Testing types** | `Manual` `Functional` `Integration` `End-to-End` `Regression` `Smoke & Sanity` `Exploratory` `Playtesting` `Compatibility` `Localization` `Performance` |
+| **Platforms & domains** | `Android` `iOS` `Mobile apps` `Web apps` `Live events` `Multiplayer sync` `Progression & rewards` `In-app purchases` `Ads` `A/B testing` |
+| **Test design** | `Requirement analysis` `Test cases` `Test plans` `Bug reports` `Severity & priority` `Defect lifecycle` `Boundary value analysis` `Edge cases` `Bug isolation` |
+| **Tools** | `JIRA` `TestRail` `Charles Proxy` `Kibana` `Bugsnag` `Playgami` `Confluence` `GitHub` `3uTools` `Game Bench` `ChatGPT` `Claude` |
+| **Process** | `Agile SDLC/STLC` `Sprint planning` `Build validation` `Client reporting` `Mentoring` `Remote collaboration` |
 
 ## How I Test
 
-**Understand** → **Plan** → **Write test cases** → **Execute** → **Report bugs** → **Retest**
+| Step | Stage | What I do |
+| :-: | :-- | :-- |
+| `01` | **Understand** | Read the feature and ask questions about unclear rules |
+| `02` | **Plan** | Choose scope, devices and builds |
+| `03` | **Write test cases** | Cover normal, negative and edge cases |
+| `04` | **Execute** | Run smoke, functional and exploratory tests |
+| `05` | **Report bugs** | Log steps, environment, evidence and severity in JIRA |
+| `06` | **Retest** | Verify fixes and run regression before release |
 
 ## Proof of Work
 
@@ -66,7 +85,7 @@ I'm a **manual QA tester** with **3 years of experience** on live software produ
 
 ## Education & Learning
 
-| | | |
+| Course | Institute | When |
 | :-- | :-- | :-- |
 | **MCA** | Quantum University, Uttarakhand | Sep 2022 – Jun 2024 |
 | **BCA** | L. N. Mishra Institute of Economic Development & Social Change, Patna | Aug 2019 – Jun 2022 |
@@ -88,7 +107,7 @@ Want a portfolio like this? Take the source and make it yours. No paid hosting, 
 
 <div align="center">
 
-[![Download ZIP](https://img.shields.io/badge/-%E2%AC%87%20Download%20Source%20ZIP-3ddc84?style=for-the-badge)](https://github.com/ankitkumar-qa/ankitkumar-qa.github.io/archive/refs/heads/main.zip)
+[![Download ZIP](https://img.shields.io/badge/-Download%20Source%20ZIP-3ddc84?style=for-the-badge&logo=github&logoColor=0b0d1d)](https://github.com/ankitkumar-qa/ankitkumar-qa.github.io/archive/refs/heads/main.zip)
 [![View Repo](https://img.shields.io/badge/-View%20Repository-b58cff?style=for-the-badge&logo=github&logoColor=0b0d1d)](https://github.com/ankitkumar-qa/ankitkumar-qa.github.io)
 
 </div>
@@ -176,7 +195,7 @@ Software QA · Game QA · Manual Testing. If you're shipping something players w
 
 ---
 
-<sub>**Disclaimer:** the sample bug reports, test cases, test plans, checklists and test-run display are illustrative demonstrations of QA methodology, not real defect records or live results. No confidential tickets, proprietary builds or player data are shared. Game names and trademarks belong to their owners.</sub>
+<sub>**Disclaimer:** the sample bug reports, test cases, test plans and test-run display are illustrative demonstrations of QA methodology, not real defect records or live results. No confidential tickets, proprietary builds or player data are shared. Game names and trademarks belong to their owners.</sub>
 
 <sub>**Template usage:** the website code may be downloaded, adapted and published as your own personal portfolio. Replace my name, photo, resume, contact details, experience and QA examples with your own. Reuse of the template does not extend to my personal content or third-party trademarks.</sub>
 
