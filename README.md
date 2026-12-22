@@ -1,146 +1,88 @@
 <div align="center">
 
-<a href="https://ankitkumar-qa.github.io/">
-  <img src="assets/banner.png" alt="Ankit Kumar, Senior Test Engineer. Break it first." width="100%">
-</a>
+<a href="https://ankitkumar-qa.github.io/"><img src="assets/banner.png" alt="Ankit Kumar, QA Tester. Break it first." width="100%"></a>
 
-<br>
+<br><br>
 
-[![Live Portfolio](https://img.shields.io/badge/-Live%20Portfolio-3ddc84?style=for-the-badge&logo=googlechrome&logoColor=0b0d1d)](https://ankitkumar-qa.github.io/)
-[![Resume](https://img.shields.io/badge/-Resume%20PDF-b58cff?style=for-the-badge&logo=readme&logoColor=0b0d1d)](resumes/Ankit_Kumar_Resume.pdf)
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-5fa8ff?style=for-the-badge&logo=linkedin&logoColor=0b0d1d)](https://www.linkedin.com/in/mr-ankit-kumar7/)
-[![Download](https://img.shields.io/badge/-Download%20Source-f0c24b?style=for-the-badge&logo=github&logoColor=0b0d1d)](https://github.com/ankitkumar-qa/ankitkumar-qa.github.io/archive/refs/heads/main.zip)
+<a href="https://ankitkumar-qa.github.io/"><img src="https://img.shields.io/badge/Live_Portfolio-3ddc84?style=for-the-badge&logo=googlechrome&logoColor=0b0d1d" alt="Live Portfolio"></a>
+<a href="resumes/Ankit_Kumar_Resume.pdf"><img src="https://img.shields.io/badge/Resume-b58cff?style=for-the-badge&logo=readdotcv&logoColor=0b0d1d" alt="Resume"></a>
+<a href="https://www.linkedin.com/in/mr-ankit-kumar7/"><img src="https://img.shields.io/badge/LinkedIn-5fa8ff?style=for-the-badge&logo=linkedin&logoColor=0b0d1d" alt="LinkedIn"></a>
+<a href="mailto:ankitsharmaeway@gmail.com"><img src="https://img.shields.io/badge/Email-f0c24b?style=for-the-badge&logo=gmail&logoColor=0b0d1d" alt="Email"></a>
 
-<sub>**[Profile](#-profile)** · **[Toolbox](#-toolbox)** · **[Process](#-how-i-test)** · **[Proof of Work](#-proof-of-work)** · **[Under the Hood](#-under-the-hood)** · **[Use This Template](#-use-this-template)** · **[Contact](#-lets-talk)**</sub>
+**[About](#about)** · **[Experience](#experience)** · **[Skills](#skills--tools)** · **[Process](#how-i-test)** · **[Proof of Work](#proof-of-work)** · **[Education](#education--learning)** · **[Template](#use-this-template)**
 
 </div>
 
-<br>
+---
 
-## ✦ Profile
+## About
 
-```yaml
-name:        Ankit Kumar
-role:        Senior Test Engineer
-focus:       [Game QA, LiveOps QA, Manual Testing]
-experience:  3 years
-tenure:      GlobalStep Services Pvt. Ltd. (Nov 2023 – Oct 2026)
-mindset:     "Break it first."
-status:      open to on-site roles and relocation, immediate joiner
-```
+I'm a **manual QA tester** with **3 years of experience** on live software products, mostly mobile games. I find the bugs users would hit first, check purchases and ads, read the network traffic behind a bug, and write reports developers can act on.
 
-I test live mobile games and software products where quality meets release pressure: functional testing, defect investigation, monetization flows, and bug reports that developers can act on without a follow-up question.
+> 🟢 **Available to join immediately.** Open to QA roles, including on-site and relocation.
 
-<br>
+## Experience
 
-## ✦ What I Bring
+### Senior Test Engineer · GlobalStep Services Pvt Ltd
+<sub>November 2023 to October 2026</sub>
 
-|  |  |
-| --- | --- |
-| 🚦 **Release confidence** | New builds, live events and regression cycles across Android and iOS |
-| 💳 **Monetization QA** | In-app purchases, inventory, receipt validation, sandbox payments, currency conversion and ads |
-| 🔍 **Evidence-first debugging** | Network inspection with Charles Proxy, so every defect arrives with proof |
-| 🐞 **Clean defect tracking** | JIRA tickets with preconditions, repro steps, severity and video evidence |
-| 🤝 **Team impact** | Fix verification, build validation, client reporting and mentoring |
+- Tested live mobile games across new builds, live events and regression rounds.
+- Caught lost and duplicated items by checking Google Play and App Store receipt validation, sandbox payments and currency conversion.
+- Used Charles Proxy to trace the cause behind ad and purchase bugs.
+- Logged JIRA defects with preconditions, steps, severity and video evidence, then retested fixes.
+- Validated builds, reported results to the client and mentored teammates.
 
-**Games tested:** 🎲 Monopoly GO! (board game with live events and rewards) · 🏃 Stumble Guys (multiplayer party game) · ⚔️ Marvel Strike Force (squad-based RPG)
+| Game tested | Type |
+| :-- | :-- |
+| **Monopoly GO!** | Board game with live events and rewards |
+| **Stumble Guys** | Multiplayer party game |
+| **Marvel Strike Force** | Squad RPG with deep progression |
 
-<br>
-
-## ✦ Toolbox
+## Skills & Tools
 
 | Area | Coverage |
-| --- | --- |
-| 🧪 **Testing types** | Manual, functional, integration, end-to-end, regression, smoke, sanity, exploratory, playtesting, compatibility, localization, performance |
-| 📱 **Platforms** | Android, iOS, mobile games, mobile apps, web apps |
-| 🎮 **Game QA** | Live events, multiplayer sync, progression, rewards, IAP, ads, A/B testing |
-| 📐 **Test design** | Requirement analysis, test cases, test plans, bug reports, severity and priority, defect lifecycle, boundary value analysis, edge cases, bug isolation |
-| 🛠️ **Tools** | JIRA, TestRail, Charles Proxy, Kibana, Bugsnag, Playgami, Confluence, GitHub, 3uTools, Game Bench, ChatGPT, Claude |
-| 🔄 **Process** | Agile, SDLC, STLC, sprint planning, build validation, client reporting, remote collaboration |
-
-<br>
-
-## ✦ How I Test
-
-```text
- Understand  ──▶  Plan  ──▶  Design  ──▶  Execute  ──▶  Report  ──▶  Retest
-```
-
-| Step | What happens |
 | :-- | :-- |
-| **1 · Understand** | Review requirements and clarify feature rules |
-| **2 · Plan** | Define scope, devices, environments and builds |
-| **3 · Design** | Write positive, negative and edge-case test cases |
-| **4 · Execute** | Smoke, functional and exploratory testing |
-| **5 · Report** | Reproducible steps, environment, severity and evidence |
-| **6 · Retest** | Verify fixes and run regression before release |
+| **Testing types** | Manual · Functional · Integration · End-to-End · Regression · Smoke & Sanity · Exploratory · Playtesting · Compatibility · Localization · Performance |
+| **Platforms & domains** | Android · iOS · Mobile apps · Web apps · Live events · Multiplayer sync · Progression & rewards · In-app purchases · Ads · A/B testing |
+| **Test design** | Requirement analysis · Test cases · Test plans · Bug reports · Severity & priority · Defect lifecycle · Boundary value analysis · Edge cases · Bug isolation |
+| **Tools** | JIRA · TestRail · Charles Proxy · Kibana · Bugsnag · Playgami · Confluence · GitHub · 3uTools · Game Bench · ChatGPT · Claude |
+| **Process** | Agile SDLC/STLC · Sprint planning · Build validation · Client reporting · Mentoring · Remote collaboration |
 
-<br>
+## How I Test
 
-## ✦ Proof of Work
+**Understand** → **Plan** → **Write test cases** → **Execute** → **Report bugs** → **Retest**
 
-| Artifact | Scenario |
-| --- | --- |
-| 🐞 Bug report | Purchased item missing after app restart |
-| 🐞 Bug report | Co-op partner progress desynchronization |
-| 🐞 Bug report | Player-reported leaderboard issue that cannot be reproduced |
-| ✅ Test cases | Purchase, persistence, restoration, cancellation, network interruptions |
-| ✅ Test cases | Daily reward autoclaim, feature flags, resets, duplicate rewards, upgrades |
-| 📋 Test plan | In-app purchase flow: scope, environments, risks, exit criteria |
-| 📱 Checklist | Screen sizes, OS versions, interruptions, network changes, orientation, localization |
+## Proof of Work
 
-<div align="center">
+| Sample | Scenario | Focus |
+| :-- | :-- | :-- |
+| 🐞 **Bug report** | Daily reward is added twice after reopening the app | Critical · 5/5 repro |
+| ✅ **Test case** | Unclaimed daily reward does not carry over to the next day | Edge case |
+| 📋 **Test plan** | In-app purchase flow | Scope, approach, risks, exit criteria |
 
-**[Explore the full QA work on the live site →](https://ankitkumar-qa.github.io/#work)**
+**[View the full samples on the live site →](https://ankitkumar-qa.github.io/#work)**
 
-</div>
+<sub>These samples use made-up features and are not from any employer or client project.</sub>
 
-<sub>All artifacts are illustrative demonstrations of QA methodology, not real defect records.</sub>
+## Education & Learning
 
-<br>
+| | | |
+| :-- | :-- | :-- |
+| **MCA** | Quantum University, Uttarakhand | Sep 2022 – Jun 2024 |
+| **BCA** | L. N. Mishra Institute of Economic Development & Social Change, Patna | Aug 2019 – Jun 2022 |
+| **ISTQB Foundation Level course** | Crash course by Rahul Shetty Academy (course, not a certification) | Oct 2026 |
+| **In progress** | SQL, API testing with Postman, test automation basics | Now |
 
-## ✦ Learning Path
+## Under the Hood
 
-| | |
-| --- | --- |
-| 🎓 **MCA** | Quantum University, Uttarakhand · September 2022 – June 2024 |
-| 🎓 **BCA** | L. N. Mishra Institute of Economic Development & Social Change, Patna · August 2019 – June 2022 |
-| 📜 **ISTQB Foundation Level preparation course** | Rahul Shetty Academy · completed October 2026 (a course completion, not an ISTQB certification) |
-| 🚀 **Now learning** | SQL, REST API testing with Postman, test automation fundamentals |
+Hand-built in a single `index.html`: **HTML, CSS and vanilla JavaScript**, with no framework or build step.
 
-<br>
+- Dark theme with Instrument Serif headlines and Inter body text
+- Rotating title, magnifying navigation dock and a hidden achievement
+- Reduced-motion support, print styles and copy-to-clipboard email
+- Social preview image and home-screen icon, hosted on GitHub Pages
 
-## ✦ Under the Hood
-
-> Hand-built. **No framework, no build step, no npm.** One `index.html` does everything.
-
-| Layer | What's used |
-| --- | --- |
-| **Markup** | HTML5 with semantic sections: `home`, `experience`, `skills`, `process`, `checklists`, `work`, `background`, `contact` |
-| **Styling** | CSS3 custom properties, dark glassmorphism (`backdrop-filter`), green, purple, yellow and blue accents |
-| **Typography** | Google Fonts: **Instrument Serif** for headlines, **Inter** for body text |
-| **Interactivity** | Vanilla JavaScript: expandable experience, interactive QA samples, test-run status display, email copy via the Clipboard API |
-| **Graphics** | Inline SVG icons, embedded base64 profile photo |
-| **Polish** | Animated intro, navigation dock, hidden achievement, reduced-motion support, keyboard focus styles, print-friendly CSS |
-| **Responsive** | Desktop, tablet and mobile from a single page |
-| **Sharing** | Canonical URL, Open Graph metadata, social preview image, home-screen icon |
-| **Hosting** | GitHub Pages: free, auto-deployed on every push to `main` |
-
-```text
-ankitkumar-qa.github.io/
-├── index.html
-├── og-image.png             # 1200×630 social preview
-├── apple-touch-icon.png     # 180×180 home-screen icon
-├── assets/
-│   └── banner.png           # README banner
-├── resumes/
-│   └── Ankit_Kumar_Resume.pdf
-└── README.md
-```
-
-<br>
-
-## ✦ Use This Template
+## Use This Template
 
 Want a portfolio like this? Take the source and make it yours. No paid hosting, no framework, no install.
 
@@ -169,7 +111,7 @@ python -m http.server 8000      # then open http://localhost:8000
 3. Swap the QA samples for your **own original** examples. Never claim someone else's work.
 4. For your photo, find `data:image/jpeg;base64` in the avatar `<img>`, replace the whole `src` with `profile.jpg`, and put your image beside `index.html`.
 5. Drop your resume PDF in `resumes/` and update all three references to `resumes/Ankit_Kumar_Resume.pdf`.
-6. Update the canonical URL, Open Graph URL and preview image URLs. Replace `og-image.png` (1200×630) and `apple-touch-icon.png` (180×180) with your own versions in the same theme, or remove those references.
+6. Update the canonical URL, Open Graph URL and preview image URLs. Replace `assets/banner.png`, `og-image.png` (1200×630) and `apple-touch-icon.png` (180×180) with your own versions in the same theme, or remove those references.
 7. Tweak the colors in the CSS `:root` variables.
 8. Open `index.html` in your browser and test the layout, navigation and every link.
 
@@ -216,7 +158,7 @@ Official guide: [Creating a GitHub Pages site](https://docs.github.com/en/pages/
 
 <br>
 
-## ✦ Let's Talk
+## Let's Talk
 
 Software QA · Game QA · Manual Testing. If you're shipping something players will touch, I'd like to help make it solid.
 
